@@ -72,27 +72,3 @@ body a.internal
   }
 }
 
-/* Enable smooth horizontal scrolling for tables on mobile screens */
-table {
-  display: block;
-  max-width: 100%;
-  overflow-x: auto;
-  white-space: nowrap;
-  -webkit-overflow-scrolling: touch;
-}
-
-/* Optional: Keep headers and cells padded for readability */
-table th,
-table td {
-  min-width: 120px; /* Prevents columns from compressing too narrow */
-  padding: 8px 12px;
-}
-
-/* fix base tables broken 5.2.0 */
-.bases-table {
-  position: relative !important;
-  flex: none !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-}
