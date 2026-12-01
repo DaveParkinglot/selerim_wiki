@@ -113,6 +113,7 @@ plugins:
       theme: its-theme
       mode: dark
       variation: drowned
+      themeFonts: true
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"

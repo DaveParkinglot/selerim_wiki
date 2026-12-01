@@ -72,3 +72,31 @@ body a.internal
   }
 }
 
+// temp fix: Give the Quartz v5 Explorer container a solid background with ITS Theme
+html[saved-theme="dark"] {
+  // Keep callouts at normal stacking order so they never hide behind page backgrounds
+  .callout,
+  [data-callout] {
+    position: relative;
+    z-index: auto;
+  }
+
+  // Raise the Explorer container and its drawer/panel above callouts
+  .explorer[data-quartz-plugin="explorer"] {
+    position: relative;
+    z-index: 200;
+
+    .explorer-content {
+      z-index: 210;
+      background-color: var(--side-bar, var(--background-primary, rgb(26, 30, 36))) !important;
+      opacity: 1 !important;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  html[saved-theme="dark"] .explorer[data-quartz-plugin="explorer"] .explorer-content {
+    position: fixed !important;
+    z-index: 250 !important;
+  }
+}
