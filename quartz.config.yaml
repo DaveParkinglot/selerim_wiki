@@ -235,7 +235,7 @@ plugins:
       position: footer
       priority: 105
   - source: "@quartz-community/recent-notes"
-    enabled: false
+    enabled: true
     options:
       title: Recent Notes
       limit: 5
