@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-04T14:50:43.511Z
-modified: 2026-08-04T23:24:09.038Z
-published: 2026-08-04T23:24:09.038Z
+modified: 2026-12-04T12:16:50.046Z
+published: 2026-12-04T12:16:50.046Z
 born: 215
 Ancestry:
   - Half-Elf
@@ -55,7 +55,7 @@ Since exiting the employment of Captain Bone, Purt has become addicted to "[[Anc
 
 - **Voice**: Ragged like he just smoked a pack of cigs
 - **Traits**: Unreliable, easily succumbs to vices
-- **Goals**: Acquire more [[Ancient Dragon Marrow]]
+- **Goals**: Stay sober from [[Ancient Dragon Marrow]]
 - **Appearance:** Pale and sallow with thin white hair, cracked teeth, rheumy right eye
 
 # Relationships

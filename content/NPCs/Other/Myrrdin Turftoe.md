@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-07-21T15:30:43.000Z
-modified: 2026-10-08T14:06:20.109Z
-published: 2026-10-08T14:06:20.109Z
+modified: 2026-12-04T12:15:58.512Z
+published: 2026-12-04T12:15:58.512Z
 born: -22
 Ancestry: Halfling
 Gender: Male
@@ -44,7 +44,7 @@ Author: Jordan
 
 # Overview
 
-- [[Francis Greenstrider De Luca]]'s druidic mentor and savior from early in his adventuring career. He leads the Circle of the Thicket and lives amongst the pines of The Wild Thicket.
+- [[Francis Greenstrider De Luca]]'s druidic mentor and savior from early in his adventuring career. He leads the Circle of the Thicket and lives amongst the pines of the Wild Thicket.
   - He is the druid that rescued Frankie from being attacked by minions of [[Tzastis the Collector]].
   - He also then trained Frankie in druidcraft.
   - As an old mentor he likes to test or quiz Frankie on his druidic knowledge.
