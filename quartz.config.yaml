@@ -114,14 +114,20 @@ plugins:
       mode: dark
       variation: drowned
       themeFonts: true
+  - source: "@quartz-community/folder-page"
+    enabled: true
+    options:
+        showFolderCount: true
+        showSubfolders: true
+        prefixFolders: false
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
-    enabled: true
+    enabled: false
     options: {}
     order: 45
   - source: "@quartz-community/encrypted-pages"
-    enabled: true
+    enabled: false
     options:
       iterations: 600000
       passwordField: password
@@ -145,15 +151,15 @@ plugins:
     enabled: true
   - source: "@quartz-community/content-page"
     enabled: true
-  - source: "@quartz-community/folder-page"
-    enabled: true
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      folderDefaultState: collapsed
-      folderClickBehavior: link
+      title: Explorer # defaults to the translated "Explorer"
+      folderClickBehavior: link # "link" to navigate or "collapse" to toggle
+      folderDefaultState: collapsed # "collapsed" or "open"
+      useSavedState: false
     layout:
       position: left
       priority: 50
@@ -186,7 +192,7 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: false
+    enabled: true
     layout:
       position: beforeBody
       priority: 30
