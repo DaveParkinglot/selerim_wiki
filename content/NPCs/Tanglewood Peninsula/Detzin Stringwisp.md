@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Detzin
 created: 2025-11-02T15:33:16.000Z
-modified: 2026-10-08T14:08:42.474Z
-published: 2026-10-08T14:08:42.474Z
+modified: 2026-12-04T12:20:55.693Z
+published: 2026-12-04T12:20:55.693Z
 born: 224
 Ancestry:
   - Wood Elf
@@ -54,7 +54,7 @@ Author: Jordan
 
 - Detzin was being held captive by the Marrowsucker gnolls, when he was rescued. He may have partaken in some of "The Substance" before and after being rescued.
 
-## [[Lighting the Lighthouse DM|Lighting the Lighthouse]]
+## [[Lighting the Lighthouse]]
 
 - Detzin and a group of adventurers were tasked with dispelling the necrotic aura surrounding Aldwood Lighthouse.
 
