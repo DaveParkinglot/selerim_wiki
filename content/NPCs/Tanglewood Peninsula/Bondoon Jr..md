@@ -18,40 +18,35 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Bondoon Jr.
->
 > ![[z_assets/bondoon_jr.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 21 years
->
+> 
 > **Ancestry**: Human
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Heir to the Cereal Factory
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - An aspiring adventurer, he is tired of spending all his days cooped up at the Bondoon Cereal Factory.
 - His father's mysterious disappearance thrust him into the family business, but he still finds time to go on adventures.
 
 # Attributes
-
 - **Voice**: Uncertain and squeaky
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

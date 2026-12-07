@@ -20,43 +20,39 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Stephenie Stalacnicz
->
 > ![[z_assets/stephenie_stalacnicz.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 22 years
->
+> 
 > **Ancestry**: Drow Elf
->
+> 
 > **Gender**: Female
->
+> 
 > **Location**: [[Places/White Grove.md|White Grove]]
->
+> 
 > **Role**: Student, Junior
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/White Grove - First Semester.md|White Grove - First Semester]], [[Adventures/White Grove - Summer Vacation.md|White Grove - Summer Vacation]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - A brilliant student who tested out of a good deal of classes. She started as a junior but is constantly held back academically and otherwise by her jock boyfriend [[Asmodeas Brickhaus]].
 - Her on again off again relationship with [[Asmodeas Brickhaus]] has been very bad for her academic career.
 
 # Attributes
-
 - **Voice**: Mean girls
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 
 | Name                   | Relationship |
 | ---------------------- | ------------ |
 | [[Asmodeas Brickhaus]] | Boyfriend    |
+

@@ -18,47 +18,41 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Crombo the Cook
->
 > ![[z_assets/crombo_the_cook.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 18 years
->
+> 
 > **Ancestry**: Dragonborn
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Adventurer, Bard, Head Chef
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
 
 ## [[The High Rollers Campaign]]
-
 - Carefree dragonborn bard who wants to be an adventurer, unfortunately he is also the full time head chef at The Soggy Bottom and his work schedule is insane.
 - He goes by "The Unchained" after he was rescued from being kidnapped by kobolds.
 
 ## [[The Hunt for Pill'Grim]]
-
 - He was attempting to create an adventuring party with [[Bondoon Jr.]]
 - His new party was at the adventurer tryouts for the teleporter adventure.
 
 # Attributes
-
 - **Voice**: Normal
-- **Traits**:
+- **Traits**: 
 - **Goals:** Become a renowned adventurer
-- **Appearance**:
+- **Appearance**: 
 
 # Relationships
 

@@ -10,15 +10,12 @@ Ancestry: Orc
 ---
 
 > [!infobox|right]
->
 > ## Bobby Dismorphia
->
-> ![[z_assets/bobby_dismorphia.png|300]]
->
-> ## Details
+>![[z_assets/bobby_dismorphia.png|300]]
+>## Details
 >
 > **Ancestry**: Orc
->
+> 
 > **Class:** Fighter
 
 Bobby hails from his parent's basement in [[Borfield]], where he lived most of his life as a NEAT before adventure turned him into something more. He brings both cluelessness and confidence to the table—in ample amounts.

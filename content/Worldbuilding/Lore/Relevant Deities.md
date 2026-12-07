@@ -8,7 +8,7 @@ Author: Jordan
 
 List of deities relevant to the world of Selerim that have come up so far (not an exhaustive list).
 
-For a more exhaustive list of potential deities, visit <https://5e.tools/deities.html>.
+For a more exhaustive list of potential deities, visit [https://5e.tools/deities.html](https://5e.tools/deities.html).
 
 | **Deity**       | **Alignment**  | **Category/**<br><br>**Pantheon**    | **Domains**              | **Province**                         | **Symbol**                                         | **5etools Link**                                                                        |
 | --------------- | -------------- | ------------------------------------ | ------------------------ | ------------------------------------ | -------------------------------------------------- | --------------------------------------------------------------------------------------- |

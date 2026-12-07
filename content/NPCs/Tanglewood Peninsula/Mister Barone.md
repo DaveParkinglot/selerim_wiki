@@ -18,40 +18,35 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Mister Barone
->
 > ![[z_assets/mister_barone.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 47 years
->
+> 
 > **Ancestry**: Hobgoblin
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Bouncer
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - The tough burly bouncer at The Soggy Bottom Tavern, he has put the beatdown on many people who deserved it and some who didn't.
 - Once, while doing his job, his uppercut knocked [[Tadeusz]] 10 feet into the air.
 
 # Attributes
-
 - **Voice**: Stupid
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

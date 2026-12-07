@@ -15,7 +15,7 @@ Role:
   - Former Adventurer
 Affiliation:
   - Tavernstool
-  - "[[Player Characters/The High Rollers/index|The High Rollers]]"
+  - "[[Selerim Wiki/Player Characters/The High Rollers/index|The High Rollers]]"
 Appearances:
   - "[[The High Rollers Campaign]]"
   - "[[Spring Cleaning in Scrimshaw City]]"
@@ -26,39 +26,34 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Hugh Mann
->
-> ![[z_assets/hugh_mann_human.png]]
->
+> ![[z_assets/hugh_mann_human.png]] 
 > > [!caption|center]
 > > Hugh Mann's human form
->
+> 
 > ![[z_assets/hugh_mann_devil.png|300]]
->
 > > [!caption|center]
 > > Hugh Mann's devil form
->
+> 
 > ## Details
->
+> 
 > **Age:** 327 years
->
+> 
 > **Ancestry**: Fiend (Devil)
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Scrimshaw City.md|Scrimshaw City]]
->
+> 
 > **Role**: El Presidente, Former Adventurer
->
+> 
 > **Affiliation:** Tavernstool, [[Player Characters/The High Rollers/index.md|The High Rollers]]
->
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]], [[Adventures/Spring Cleaning in Scrimshaw City.md|Spring Cleaning in Scrimshaw City]], [[Adventures/The Hellnight Soirée.md|The Hellnight Soirée]], [[Adventures/Escape from the Fathomless Vault.md|Escape from the Fathomless Vault]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 See also: [[Daemon Darkfyre]]
 
 - A devil from one of the Nine Hells who isn't actually all that bad.
@@ -68,13 +63,12 @@ See also: [[Daemon Darkfyre]]
 - His status as a devil is, at this point, widely known in Scrimshaw.
 
 # Attributes
-
 - **Voice**: Flat, official, corporate... almost bored at times
 - **Traits**: Uses flattery and can be highly manipulative. Friendship lasts forever
-- **Goals:**
-  - Vengeance upon those who have wronged me
-  - Keep the Abyssal Rift closed
-  - Rule in Scrimshaw without drawing the attention of other fiends
+- **Goals:** 
+	- Vengeance upon those who have wronged me
+	- Keep the Abyssal Rift closed
+	- Rule in Scrimshaw without drawing the attention of other fiends
 - **Appearance**: Often appears as human
 
 # Relationships

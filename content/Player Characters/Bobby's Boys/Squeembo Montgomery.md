@@ -11,15 +11,12 @@ Ancestry: Halfling
 ---
 
 > [!infobox|right]
->
 > ## Squeembo Montgomery
->
-> ![[z_assets/squeembo_montgomery.png|300]]
->
-> ## Details
+>![[z_assets/squeembo_montgomery.png|300]]
+>## Details
 >
 > **Ancestry**: Halfling
->
+> 
 > **Class:** Cleric
 
-Squeembo is a very sober ex-gambling addict who worships [[Lathander]].
+Squeembo is a very sober ex-gambling addict who worships [[Lathander]]. 

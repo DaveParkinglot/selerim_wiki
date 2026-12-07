@@ -8,16 +8,17 @@ tags:
 Author: Jordan
 ---
 
-_**b-b-b-bonus setting!**_
+***b-b-b-bonus setting!***
 "so it's basically 5,000 years in the future"
 -mike doom 2025
 
 Organization pending!
 
 Key Factions:
-
 - [[Deep Rock Corporation]]
 - [[Batista Syndicate]]
 - [[Tiialan Logistics]]
 - [[Astral Empire of Tiialia]]
 - [[Avandra Collective]]
+
+

@@ -9,12 +9,11 @@ published: 2026-08-07T12:43:55.116Z
 Author: Jordan
 ---
 
-The largest and most prolific [[Living Realms|Living Realm]] of Selerim, the Summer Lands are largely unaffected by the dreaded [[Violet Bleed]]. Named by the [Seldarine](https://5e.tools/tables.html#elf%20deities%20\(the%20seldarine\)_mtf) before they departed Selerim, this Living Realm was given as recompense to the survivors of the [[Nameless War]].
+The largest and most prolific [[Living Realms|Living Realm]] of Selerim, the Summer Lands are largely unaffected by the dreaded [[Violet Bleed]]. Named by the [Seldarine](https://5e.tools/tables.html#elf%20deities%20(the%20seldarine)_mtf) before they departed Selerim, this Living Realm was given as recompense to the survivors of the [[Nameless War]].
 
-Folk of these lands are mostly aware that they are surrounded by arcane fallout, but their Living Realm is large enough that expansion has not butted up against the fallout. Unfortunately for the folk of this realm, the [[Darkwells]] flooded much of the realm, diminishing its size.
+Folk of these lands are mostly aware that they are surrounded by arcane fallout, but their Living Realm is large enough that expansion has not butted up against the fallout. Unfortunately for the folk of this realm, the [[Darkwells]] flooded much of the realm, diminishing its size. 
 
 In the current age, the Summer Lands span a 400 mile strip along Selerim's equator.
-
 ```base
 views:
   - type: leaflet-map

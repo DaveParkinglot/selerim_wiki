@@ -18,38 +18,33 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Jack Smith
->
 > ![[z_assets/jack_smith.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 48 years
->
+> 
 > **Ancestry**: Human
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Nova Jersaeria.md|Nova Jersaeria]]
->
+> 
 > **Role**: Blacksmith
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - His friends call him Jack "Don't call me 'Black Jack'" Black Jack Smith
 - Owner of the blacksmith shop Steel Yourself.
 - Once had his own party montage with [[Player Characters/The High Rollers/index|The High Rollers]].
 - Hates it when you call him Black Jack.
 
 # Attributes
-
 - **Voice**: Normal
 - **Traits**: No nonsense blacksmith, tends not to haggle
 - **Goals:** Create works of art with metal

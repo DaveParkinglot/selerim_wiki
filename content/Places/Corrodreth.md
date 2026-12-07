@@ -10,7 +10,7 @@ Type:
   - Landmark
 founded_year: -1555
 Appearances:
-  - "[[Adventures/Morganth's LEGION OF DOOM|Morganth's LEGION OF DOOM]]"
+  - "[[Selerim Wiki/Adventures/Morganth's LEGION OF DOOM|Morganth's LEGION OF DOOM]]"
   - "[[Escape from the Fathomless Vault]]"
 marker:
   - coordinates: 160, 180
@@ -23,49 +23,48 @@ tags:
 ---
 
 > [!infobox|right]
->
 > ## Corrodreth
->
 > ![[z_assets/corrodreth.png|600]]
->
 > ## Details
+> 
+>**Type**: Landmark
 >
-> **Type**: Landmark
+>**Age:** 1,821 years
 >
-> **Age:** 1,821 years
+>**Population**: \-
 >
-> **Population**: -
+>**Affiliation**: \-
 >
-> **Affiliation**: -
+>**Government:** \-
 >
-> **Government:** -
->
-> **Appearances:** [[Adventures/Morganth's LEGION OF DOOM.md|Morganth's LEGION OF DOOM]], [[Adventures/Escape from the Fathomless Vault.md|Escape from the Fathomless Vault]]
+>**Appearances:** [[Adventures/Morganth's LEGION OF DOOM.md|Morganth's LEGION OF DOOM]], [[Adventures/Escape from the Fathomless Vault.md|Escape from the Fathomless Vault]]
 
 # Overview
-
 #### Origins
-
 - Corrodreth was built at the height of the [[Generations' War]] by an empire that mysteriously appeared, seemingly from the [[Violet Bleed|arcane fallout]] surrounding the [[Summer Lands]].
 - The mysterious empire that built Corrodreth once occupied all lands west of the Bleeding Peeks, according to archeological records.
 - The empire collapsed soon after the [[Darkwells]] flooded much of the [[Summer Lands]]. This left Corrodreth as a lone city state.
 
 #### The Serpent Wars
-
 Known in these times as "The Salted City", the desolate ruins of Corrodreth are talked of in hushed tones by citizens of [[Factions/Kingdom of Tiialia/index|Tiialia]]. At the conclusion of the [[Serpent Wars]], the enraged Tiialans laid siege to the city, destroying and salting it to ensure that no green thing would again grow in Corrodreth. Much of the city was left as is, as the destruction wrought by the Tiialan artillery mages was devastating. The landscape surrounding Corrodreth still suffers from these wounds, a sobering reminder of the realities of arcane warfare.
 
 It is said that the yuan-ti warlocks summoned an eldritch entity to the city in its twilight hour, but it would not serve, and so it remains buried in the deepest chambers of the ruined city.
 
 # Attributes
-
 - **Appearance**: Destroyed cityscape, eldritch horrors at every turn
 - **Dangers/Secrets**: Eldritch entity below the city
 - **Points of Interest**:
-  - The Breach
-  - The Tomb of Zalaash
+	- The Breach
+	- The Tomb of Zalaash
 
 # Hooks
-
 - Flashes in the night sky above Corrodreth
 - Secrets of the yuan-ti arch-warlocks remain buried beneath the ruins
 - Wicked creatures now lay claim to the environs of Corrodreth
+
+
+
+
+
+
+

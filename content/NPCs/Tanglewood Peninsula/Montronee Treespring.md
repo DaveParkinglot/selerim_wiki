@@ -20,39 +20,34 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Montronee Treespring
->
 > ![[z_assets/montronee_treespring.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 139 years
->
+> 
 > **Ancestry**: Half Sea Elf
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Archdruid, Leader of The Cult of the Crab
->
+> 
 > **Affiliation:** [[Factions/Cult of the Crab.md|Cult of the Crab]]
->
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 Crabbley's Cult of the Crab is led by this kindly druid with sea elf blood.
 
 # Attributes
-
-- **Voice**:
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Voice**: 
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

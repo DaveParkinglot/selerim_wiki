@@ -21,40 +21,35 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Vyvian Wynter
->
 > ![[z_assets/vyvian_wynter.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 16 years
->
+> 
 > **Ancestry**: Human
->
+> 
 > **Gender**: Female
->
+> 
 > **Location**: [[Places/White Grove.md|White Grove]]
->
+> 
 > **Role**: Student, Freshman
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/White Grove - First Semester.md|White Grove - First Semester]], [[Adventures/White Grove - Summer Vacation.md|White Grove - Summer Vacation]], [[Adventures/Escape from the Fathomless Vault.md|Escape from the Fathomless Vault]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - A friendly/bossy girl studying at [[White Grove]].
 - Tries to protect [[Vowel Noosins]] from those who would take advantage of his meek will.
 
 # Attributes
-
 - **Voice**: Vaguely Australian feminine
-- **Traits**:
+- **Traits**: 
 - **Goals:** Graduate with a 4.0 GPA
-- **Appearance**:
+- **Appearance**: 
 
 # Relationships
 
@@ -63,3 +58,4 @@ Author: Jordan
 | [[Vowel Noosins]]         | Study buddy, protector |
 | [[Stibby Flimstock]]      | Study buddy            |
 | [[Curtottix Dragopolese]] | Study buddy            |
+

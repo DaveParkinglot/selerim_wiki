@@ -23,43 +23,37 @@ aliases:
 ---
 
 > [!infobox|right]
->
 > ## Gane Shillis
->
 > ![[z_assets/gane_shillis.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 32 years
->
+> 
 > **Ancestry**: Orc
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Borfield.md|Borfield]], [[Places/Scrimshaw City.md|Scrimshaw City]], Varies
->
+> 
 > **Role**: Professional Comedian, Older Cousin
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/Bobby's Bachelor Birthday Bender.md|Bobby's Bachelor Birthday Bender]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - Gane is [[Bobby Dismorphia]]'s older cousin.
 - Like Bobby, he grew up in [[Borfield]], but unlike Bobby he hit the big time through his stand-up comedy.
 - He now does comedy shows in big cities like [[Nova Jersaeria]] and [[Scrimshaw City]]. The latter is where he spends most of his time.
 
 ## [[Bobby's Bachelor Birthday Bender]]
-
 - Gane was invited to Bobby's Bachelor Birthday Bender by [[Hoary Boulder]].
-- During the party, his soul was taken by the demon lord [[Pazuzu]] to join "Pazuzu's Pals" and do stand-up for them.
+- During the party, his soul was taken by the demon lord [[Pazuzu]] to join "Pazuzu's Pals" and do stand-up for them. 
 - The boys made a deal to get Gane's soul back on weekends, but they have to complete Pazuzu's quest.
 
 # Attributes
-
 - **Voice**: Douchey a-ha
 - **Traits**: Vain and self-obsessed
 - **Goals**: Become even more famous through comedy, hang out with women, drink pumpkin turpentine IPAs
@@ -70,3 +64,4 @@ aliases:
 | Name                 | Relationship |
 | -------------------- | ------------ |
 | [[Bobby Dismorphia]] | Cousin       |
+

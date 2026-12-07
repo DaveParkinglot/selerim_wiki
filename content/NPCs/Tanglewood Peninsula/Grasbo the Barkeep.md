@@ -19,39 +19,34 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Grasbo the Barkeep
->
 > ![[z_assets/grasbo.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 53 years
->
+> 
 > **Ancestry**: Goblin
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Barkeep, Small Business Owner
->
+> 
 > **Affiliation:** [[Factions/Crabbley Council.md|Crabbley Council]]
->
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 Aspiring restauranteur in Crabbley. Owns the popular watering hole The Soggy Bottom Tavern.
 
 # Attributes
-
-- **Voice**:
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Voice**: 
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

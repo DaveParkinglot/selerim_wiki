@@ -10,15 +10,12 @@ Ancestry: Astral Elf
 ---
 
 > [!infobox|right]
->
 > ## Quarf Lustigoff
->
-> ![[z_assets/quarf_lustigoff.png|300]]
->
-> ## Details
+>![[z_assets/quarf_lustigoff.png|300]]
+>## Details
 >
 > **Ancestry**: Astral Elf
->
+> 
 > **Class:** Bard
 
 A moderately famous bard who starred in his own show for an unknown number of seasons. Quarf can often be found debating college students with bad faith arguments.

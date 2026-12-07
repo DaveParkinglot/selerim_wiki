@@ -19,39 +19,34 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Caretaker Higori
->
 > ![[z_assets/caretaker_higori.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 98 years
->
+> 
 > **Ancestry**: Sea Elf
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Scrimshaw City.md|Scrimshaw City]]
->
+> 
 > **Role**: Rogue
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - Garderner, herbalist, healer, and the caretaker of the Henge of Avandra in [[Scrimshaw City]].
 - Unseelie fey have been overtaking the henge and upsetting him quite a bit recently.
 
 # Attributes
-
 - **Voice**: Soft spoken and wise
 - **Traits**: Dislikes adventurers because no one wants to help him
-- **Goals:**
+- **Goals:** 
 - **Appearance**: Blue-gray skinned tall sea elf
 
 # Relationships

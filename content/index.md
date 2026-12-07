@@ -2,8 +2,8 @@
 publish: true
 title: Welcome to Selerim
 created: 2026-04-21T13:58:34.000Z
-modified: 2026-11-23T00:21:35.283Z
-published: 2026-11-23T00:21:35.283Z
+modified: 2026-12-06T13:39:15.942Z
+published: 2026-12-06T13:39:15.942Z
 Author: Jordan
 ---
 
@@ -36,5 +36,4 @@ views:
     scale: "0.0935"
     unit: mi
 ```
-
 [[summer_lands.webp|View full map image]]

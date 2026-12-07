@@ -24,31 +24,27 @@ aliases:
 ---
 
 > [!infobox|right]
->
 > ## Roberto Batista
->
 > ![[z_assets/roberto_batista.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 27 years
->
+> 
 > **Ancestry**: Human
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Nova Jersaeria.md|Nova Jersaeria]], [[Places/Batistallas.md|Batistallas]]
->
+> 
 > **Role**: Duke, Playboy
->
+> 
 > **Affiliation:** [[Factions/Kingdom of Tiialia/Families of Tiialia/Batista Family.md|Batista Family]]
->
+> 
 > **Appearances:** [[Adventures/The Great Tiialan Heist.md|The Great Tiialan Heist]], [[Adventures/The Rescue (and or murder) of King Antonino Esposito.md|The Rescue (and or murder) of King Antonino Esposito]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 Roberto is the young nephew of [[Lord Zalvidar Batista]]. For his 25th birthday party his uncle secured for him three Tiialan Stones, but these were all stolen by [[Player Characters/The Stacked Deck/index|The Stacked Deck]].
 
 The Stacked Deck encountered Roberto on their way into his manor for their heist, where they saw him snorting fairy dust in the gardens.
@@ -56,7 +52,6 @@ The Stacked Deck encountered Roberto on their way into his manor for their heist
 Roberto is generally known as a party boy and not as a serious member of the [[Batista Family]]
 
 # Attributes
-
 - **Voice**:  Pretentious
 - **Traits**: Pretentious
 - **Goals**: House Batista is nice, but fine wine and women/men are better.
@@ -67,3 +62,4 @@ Roberto is generally known as a party boy and not as a serious member of the [[B
 | Name                      | Relationship             |
 | ------------------------- | ------------------------ |
 | [[Lord Zalvidar Batista]] | Uncle and head of family |
+

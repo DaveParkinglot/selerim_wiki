@@ -19,35 +19,30 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Euron Underfoe
->
 > ![[z_assets/euron_underfoe.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 47 years
->
+> 
 > **Ancestry**: Tiefling
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Scrimshaw City.md|Scrimshaw City]]
->
+> 
 > **Role**: Alchemist
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 Gaunt and terse tiefling who operates the Gobblefirn Apothecary after Old Mr. Gobblefirn's strange disappearance.
 
 # Attributes
-
 - **Voice**: Precise, harsh. Older high class gentlemanly
 - **Traits**: Shifty, ambitious, clever. It's ok to sacrifice morality to get far
 - **Goals:** A thriving alchemy business

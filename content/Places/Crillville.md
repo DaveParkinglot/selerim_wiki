@@ -28,25 +28,21 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Crillville
->
 > ![[z_assets/crillville.png|500]]
->
 > ## Details
+> 
+>**Type**: Town
 >
-> **Type**: Town
+>**Age:** 81 years
 >
-> **Age:** 81 years
+>**Population**: 2,500
 >
-> **Population**: 2,500
+>**Government:** [[NPCs/Tanglewood Peninsula/Dick Gunbarrel.md|Dick Gunbarrel]], [[Factions/Tanglewood Defense Council.md|Tanglewood Defense Council]]
 >
-> **Government:** [[NPCs/Tanglewood Peninsula/Dick Gunbarrel.md|Dick Gunbarrel]], [[Factions/Tanglewood Defense Council.md|Tanglewood Defense Council]]
->
-> **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]], [[Adventures/The Lost Archives of Wigglestaff.md|The Lost Archives of Wigglestaff]], [[Adventures/The Rentpire Strikes Back.md|The Rentpire Strikes Back]]
+>**Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]], [[Adventures/The Lost Archives of Wigglestaff.md|The Lost Archives of Wigglestaff]], [[Adventures/The Rentpire Strikes Back.md|The Rentpire Strikes Back]]
 
 # Overview
-
 Crillville is a dreary fishing town on the upper reaches of the [[Tanglewood Peninsula]]. It rains frequently in Crillville due to the weather patterns in the northern parts of Boater's Bay.
 
 Crillville is closely allied with its sister town, [[Crabbley]], which was founded more recently by folk originally from Crillville. The town is protected by [[Dick Gunbarrel]], his paladins of Tyr, and the brave members of the [[Crillville Defense Force]] (CDF).
@@ -54,10 +50,9 @@ Crillville is closely allied with its sister town, [[Crabbley]], which was found
 After the terrorist attacks committed by the [[Tanglers]], both Crillville and [[Crabbley]] joined forces to create the [[Tanglewood Defense Council]].
 
 # Attributes
-
 - **Appearance**: Dark, gloomy, vaguely gothic
 - **Economy/Resources**: Fish, grain
-- **Dangers/Secrets**:
-  - Goblins and orcs from another world [[The Rentpire Strikes Back|attacked Crillville once]], and some are still at large in the northern forests
-- **Points of Interest**:
-  - The Big Shrimp (Tavern)
+- **Dangers/Secrets**: 
+	- Goblins and orcs from another world [[The Rentpire Strikes Back|attacked Crillville once]], and some are still at large in the northern forests
+- **Points of Interest**: 
+	- The Big Shrimp (Tavern)

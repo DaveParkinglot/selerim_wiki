@@ -22,44 +22,40 @@ Author: Ethan
 ---
 
 > [!infobox|right]
->
 > ## General Ernesto de la Sern
->
 > ![[z_assets/ernesto_de_la_sern.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 30 years
->
+> 
 > **Ancestry**: Human
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: Isla Ruz
->
+> 
 > **Role**: General
->
+> 
 > **Affiliation:** [[Factions/Kingdom of Tiialia/Families of Tiialia/Ruz Family.md|Ruz Family]]
->
+> 
 > **Appearances:** [[Adventures/Voyage a la Isla Ruz.md|Voyage a la Isla Ruz]], [[Adventures/The Rescue (and or murder) of King Antonino Esposito.md|The Rescue (and or murder) of King Antonino Esposito]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 General Ernesto de la Sern is [[Alejandro Ruz]]'s top general and confidant. Although born to a wealthy, noble family, General de la Sern has become a strong believer in Ruzian thought, and has helped build the Ruzian Revolutionary Guard into a formidable force.
 
 [[Player Characters/The Stacked Deck/index|The Stacked Deck]] found out that he had secretly been coordinating with forces from [[Vlorngroth]] to counterbalance the [[Batista Family]]'s potential alliance with the [[Legion of Doom]].
 
 # Attributes
-
 - **Voice**: Spanish
-- **Traits**:
+- **Traits**: 
 - **Goals**: Ruz be strong
-- **Appearance:**
+- **Appearance:** 
 
 # Relationships
 
 | Name              | Relationship |
 | ----------------- | ------------ |
 | [[Alejandro Ruz]] | Liege Lord   |
+

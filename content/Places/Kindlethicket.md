@@ -28,33 +28,28 @@ aliases:
 ---
 
 > [!infobox|right]
->
 > ## Kindlethicket
->
 > ![[z_assets/kindlethicket.png|400]]
->
 > ## Details
+> 
+>**Type**: Fey Crossing
 >
-> **Type**: Fey Crossing
+>**Age:** 2 years
 >
-> **Age:** 2 years
+>**Population**: 200
 >
-> **Population**: 200
+>**Government:** The Prince of Lamps and Luminosity
 >
-> **Government:** The Prince of Lamps and Luminosity
->
-> **Appearances:** [[Adventures/Kindlethicket - Envoys of Mitlin.md|Kindlethicket - Envoys of Mitlin]], [[Adventures/Kindlethicket - The Winter Hunt.md|Kindlethicket - The Winter Hunt]], [[Adventures/Lighting the Lighthouse.md|Lighting the Lighthouse]]
+>**Appearances:** [[Adventures/Kindlethicket - Envoys of Mitlin.md|Kindlethicket - Envoys of Mitlin]], [[Adventures/Kindlethicket - The Winter Hunt.md|Kindlethicket - The Winter Hunt]], [[Adventures/Lighting the Lighthouse.md|Lighting the Lighthouse]]
 
 # Overview
-
 Kindlethicket is a fey crossing—a location where the Selerim Material Plane intersects with The Feywild, the Plane of Faerie. It sprung up on the eastern arm of the [[Tanglewood Peninsula]] in the Spring of 264.
 
 # Attributes
-
-- **Appearance**:
-  - Faerie architecture, lots of mushrooms and twinkling lights
-  - Buildings are formed from mushrooms and trees
-  - Sprites and faeries dart around hundreds of lamps hanging from branches on trees
+- **Appearance**: 
+	- Faerie architecture, lots of mushrooms and twinkling lights
+	- Buildings are formed from mushrooms and trees
+	- Sprites and faeries dart around hundreds of lamps hanging from branches on trees
 - **Economy/Resources**: (What it produces, trades, or lacks)
 - **Dangers/Secrets**: (Rumors, threats, hidden lore)
 - **Points of Interest**: (Taverns, landmarks, shrines, ruins, etc.)

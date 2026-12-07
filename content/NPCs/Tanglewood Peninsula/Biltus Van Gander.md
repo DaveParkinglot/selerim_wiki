@@ -23,41 +23,36 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Biltus Van Gander
->
 > ![[z_assets/biltus_van_gander.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 49 years
->
+> 
 > **Ancestry**: Human
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Farmer, Former Adventurer
->
+> 
 > **Affiliation:** None
->
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - Biltus was formerly an adventurer before he and his family settled down as farmers in Crabbley.
-- His family housed [[Player Characters/The High Rollers/index|The High Rollers]] for a time, while they were on a quest to rescue the Van Gander's prized hog.
+- His family housed [[Player Characters/The High Rollers/index|The High Rollers]] for a time, while they were on a quest to rescue the Van Gander's prized hog. 
 - Unfortunately the prized hog was never recovered from the kobolds who stole it.
 
 # Attributes
-
 - **Voice**: Gruff
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

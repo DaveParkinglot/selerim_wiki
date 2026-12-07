@@ -10,9 +10,9 @@ aliases:
 > [!Quote|author no-title]
 > _"In all my long life, no [[Living Realms|Living Realm]] has made contact with our own. I once thought this fact disappointing... But, after learning of Dreth, I now think of it as a divine blessing._" <span style="float: right;">—[[Arctur Execlostrabaum]] <br> Foremost Loremaster of Selerim, Headmaster of [[White Grove|White Grove Academy]] </span>
 
-> [!caption]
+>[!caption]
 > ![[z_assets/malyks_rimespire.png|invertbc cover]]
-> Malyk's Rimespire, center of the ever-circling storm
+ Malyk's Rimespire, center of the ever-circling storm
 
 Smaller in size than its neighboring [[Living Realms|Living Realm]], Dreth is located far to the west of the [[Summer Lands]]. Geographically, these realms are each other's closest neighbors, yet their environs and cultures could not be further apart.
 

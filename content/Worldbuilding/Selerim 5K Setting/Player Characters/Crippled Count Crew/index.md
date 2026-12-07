@@ -11,7 +11,6 @@ Title: Crippled Count Crew
 The first adventuring party to blast off into the [[Outer Outer Rim]] and beyond.
 
 There have been a few changes in the roster, but there are at least these primary members:
-
 - [[AUXILIARY BOPUS BOT 4950]]
 - [[Cran Halcard]]
-- [[Sahuru]]
+- [[Sahuru]] 

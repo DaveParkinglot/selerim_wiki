@@ -20,39 +20,34 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Choncho Stonetooth
->
 > ![[z_assets/choncho_stonetooth.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 78 years
->
+> 
 > **Ancestry**: Dwarf
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Scrimshaw City.md|Scrimshaw City]]
->
+> 
 > **Role**: Bodyguard
->
+> 
 > **Affiliation:** Deepmine Delvings
->
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
-The steadfast bodyguard of [[Garm Deepmine]], he has unswerving loyalty to the Deepmines and their company [[Deepmine Delvings]].
+ The steadfast bodyguard of [[Garm Deepmine]], he has unswerving loyalty to the Deepmines and their company [[Deepmine Delvings]].
 
 # Attributes
-
 - **Voice**: Grizzled and gruff
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

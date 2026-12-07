@@ -19,36 +19,31 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Baron Neffery
->
 > ![[z_assets/baron_neffery.png|300]]
->
 > ## Details
->
+> 
 > **Age:** ??
->
+> 
 > **Ancestry**: Fiend (Devil)
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: Avernus
->
+> 
 > **Role**: Hell Baron
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The Hellnight Soirée.md|The Hellnight Soirée]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - A powerful hell baron who made a name for himself in the Blood War, he is constantly trying to usurp the holdings of other fiends across the multiverse.
 - Though he may seem polite, he is always looking for leverage in order to dominate and subjugate others.
 
 # Attributes
-
 - **Voice**: Polite English
 - **Traits**: Ruthless and ambitious
 - **Goals:** Be ruthless in business dealings, but be polite while doing it
@@ -59,3 +54,4 @@ Author: Jordan
 | Name       | Relationship |
 | ---------- | ------------ |
 | [[Pazuzu]] | Archenemy    |
+

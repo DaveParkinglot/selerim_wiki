@@ -20,38 +20,33 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Riggle Fragoo
->
 > ![[z_assets/riggle_fragoo.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 38 years
->
+> 
 > **Ancestry**: Bullywug
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Nova Jersaeria.md|Nova Jersaeria]], Sewers
->
+> 
 > **Role**: Business Frog, Magic Item Salesfrog
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - One of few Bullywugs working in Nova Jersaeria, Riggle is perhaps the city's most notable magic item salesperson.
 - He once lived in the Trackless Mire.
 - Owns The Monkey's Pawn in the sewer for shady dealings, and Riggle's Runeshop in the marketplace for less shady dealings.
 - [[Sssergio]] and [[Cock Strombolinov]] work for him.
 
 # Attributes
-
 - **Voice**: High pitched, ribbits at times because he's a frogman
 - **Traits**: Loves to do business and haggle
 - **Goals:** Earn enough money from his businesses so he can bring his family to [[Nova Jersaeria]]

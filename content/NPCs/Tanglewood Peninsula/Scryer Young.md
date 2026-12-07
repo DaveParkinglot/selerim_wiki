@@ -23,35 +23,30 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Scryer Young
->
 > ![[z_assets/scryer_young.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 48 years
->
+> 
 > **Ancestry**: Elf
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Mitlin.md|Mitlin]]
->
+> 
 > **Role**: Merchant, Scryer
->
-> **Affiliation:** -
->
+> 
+> **Affiliation:** \-
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]], [[Adventures/Kindlethicket - Envoys of Mitlin.md|Kindlethicket - Envoys of Mitlin]], [[Adventures/The Marrowsucker Contract.md|The Marrowsucker Contract]], [[Adventures/Lighting the Lighthouse.md|Lighting the Lighthouse]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
 - Business partner of [[Bwanson Wagwan]], he works with Bwanson at the magic item shop Jack of Owl Trades in [[Mitlin]].
 
 # Attributes
-
 - **Voice**: Posh nasally elf
 - **Traits**: Enjoys haggling with adventurers, and selling them magic items to help them in their quests.
 - **Goals:** Sell magic items to adventurers, make a small profit

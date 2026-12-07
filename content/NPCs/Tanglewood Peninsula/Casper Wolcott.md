@@ -19,39 +19,34 @@ Author: Jordan
 ---
 
 > [!infobox|right]
->
 > ## Casper Wolcott
->
 > ![[z_assets/casper_wolcott.png|300]]
->
 > ## Details
->
+> 
 > **Age:** 78 years
->
+> 
 > **Ancestry**: Dwarf
->
+> 
 > **Gender**: Male
->
+> 
 > **Location**: [[Places/Crabbley.md|Crabbley]]
->
+> 
 > **Role**: Blacksmith
->
+> 
 > **Affiliation:** [[Factions/Crabbley Council.md|Crabbley Council]]
->
+> 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]]
->
+> 
 > **Status:** Alive
 
 # Overview
-
-Crabbley's one and only strong armed, big bearded blacksmith.
+Crabbley's one and only strong armed, big bearded blacksmith. 
 
 # Attributes
-
-- **Voice**:
-- **Traits**:
-- **Goals:**
-- **Appearance**:
+- **Voice**: 
+- **Traits**: 
+- **Goals:** 
+- **Appearance**: 
 
 # Relationships
 

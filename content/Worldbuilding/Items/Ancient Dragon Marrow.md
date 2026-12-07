@@ -13,16 +13,16 @@ Author: Jordan
 ---
 
 > [!Quote|author no-title]
-> _"[[The Forsaken Expanse]] is littered with dragon bones that can wreck a sandskiff, but that bone marrow still contains the magics of those long-dead wyrms. It's quite the kick, or so I've heard."_ <span style="float: right;">—[[Jom'Dee the Desert Ferryman|Jom'Dee]], to [[Player Characters/The High Rollers/index|The High Rollers]] </span>
+> *"[[The Forsaken Expanse]] is littered with dragon bones that can wreck a sandskiff, but that bone marrow still contains the magics of those long-dead wyrms. It's quite the kick, or so I've heard."* <span style="float: right;">—[[Jom'Dee the Desert Ferryman|Jom'Dee]], to [[Player Characters/The High Rollers/index|The High Rollers]] </span>
 
 ![[z_assets/ancient_dragon_marrow.png]]
 
 A drug of many names, the dried marrow of the ancient dragons killed in the [[Generations' War]] is sacred to the elves of [[Mitlin]], who call it the "Substance". Other names include, but are not limited to:
-
 - Dragon Dust
 - Marrow Dust
 - Arcane Cocaine
 - ADM
+
 
 It is a powerful upper that can result in dangerous wild magic surges, depending on the user's constitution.
 
@@ -31,7 +31,7 @@ The elves of Mitlin have discovered that the magical properties are similar to t
 **Mechanically, the item works like this:**
 The marrow can be consumed with a bonus action, granting advantage on the next D20 test made within the next hour.
 Remember, addiction is a disease. After taking a hit, roll a DC 15 Constitution saving throw and consult the following table for additional effects:
-_All effects are at the DMs discretion._
+ *All effects are at the DMs discretion.*
 
 | Result             | Effect                                    |
 | ------------------ | ----------------------------------------- |

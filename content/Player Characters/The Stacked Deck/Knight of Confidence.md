@@ -9,15 +9,12 @@ Class: Fighter
 ---
 
 > [!infobox|right]
->
 > ## Knight of Confidence
->
-> ![[z_assets/knight_of_confidence.png|300]]
->
-> ## Details
+>![[z_assets/knight_of_confidence.png|300]]
+>## Details
 >
 > **Ancestry**: Human
->
+> 
 > **Class:** Fighter
 
 A devout knight of the [[Order of Confidence]]. Most known for his time adventuring with [[Player Characters/The Stacked Deck/index|The Stacked Deck]].

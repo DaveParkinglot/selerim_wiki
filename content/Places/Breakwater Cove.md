@@ -26,37 +26,33 @@ aliases:
 ---
 
 > [!infobox|right]
->
 > ## Breakwater Cove
->
 > ![[z_assets/breakwater_cove.png|500]]
->
 > ## Details
+> 
+>**Type**: Town
 >
-> **Type**: Town
+>**Age:** 162 years
 >
-> **Age:** 162 years
+>**Population**: 500
 >
-> **Population**: 500
+>**Affiliation**: \-
 >
-> **Affiliation**: -
+>**Government:** Breakwater Family
 >
-> **Government:** Breakwater Family
->
-> **Appearances:** [[Adventures/The Hidden Hoard of Winchester Bone.md|The Hidden Hoard of Winchester Bone]], [[Adventures/Sharky's Revenge.md|Sharky's Revenge]], [[Adventures/Bootknife's Bounty.md|Bootknife's Bounty]]
+>**Appearances:** [[Adventures/The Hidden Hoard of Winchester Bone.md|The Hidden Hoard of Winchester Bone]], [[Adventures/Sharky's Revenge.md|Sharky's Revenge]], [[Adventures/Bootknife's Bounty.md|Bootknife's Bounty]]
 
 # Overview
-
 Small port town originally founded by the Breakwater family.
 
 # Attributes
-
 - **Appearance**: (Architecture, landscape, or vibe)
 - **Economy/Resources**: (What it produces, trades, or lacks)
 - **Dangers/Secrets**: (Rumors, threats, hidden lore)
 - **Points of Interest**:
-  - Bone Tavern
+	- Bone Tavern
 
 # Hooks
-
 - Bone Tavern is always on the brink of going out of business, and [[Captain Winchester Bone]] always has odd jobs.
+
+
