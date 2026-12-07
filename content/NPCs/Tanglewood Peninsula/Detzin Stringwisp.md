@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Detzin
 created: 2025-11-02T15:33:16.000Z
-modified: 2026-12-07T14:11:15.159Z
-published: 2026-12-07T14:11:15.159Z
+modified: 2026-12-07T14:14:41.702Z
+published: 2026-12-07T14:14:41.702Z
 born: 224
 Ancestry:
   - Wood Elf
@@ -53,7 +53,7 @@ Detzin was being held captive by the Marrowsucker gnolls, when he was rescued. H
 Detzin and a group of adventurers were tasked with dispelling the necrotic aura surrounding Aldwood Lighthouse.
 
 ## [[Tanglewood Expedition]]
-After his Giftmas album went platinum, it seems that Detzin became a part owner of Longwood Tavern in [[Mitlin]]. He also appears to have made amends to his former loan shark [[Purt Sterner]].
+After his Giftmas album went platinum, it seems that Detzin became a part owner of Longwood Tavern in [[Mitlin]]. He also appears to have made amends with his former loan shark [[Purt Sterner]].
 
 # Attributes
 - **Voice**: Southern gentleman
