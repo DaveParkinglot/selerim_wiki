@@ -35,6 +35,10 @@ views:
       note.Sessions: 113
   - type: cards
     name: Cards
+    sort:
+      - property: Start Date
+        direction: DESC
     image: note.image
     imageAspectRatio: 0.5
     cardSize: 160
+    imageFit: contain
