@@ -6,8 +6,8 @@ filters:
     - '!file.fullname.endsWith("base")'
     - "!file.path.startsWith(\"Jordan's Notes\")"
 formulas:
-  Run Date: if(!note["Start Date"], "", if(note["End Date"], note["Start Date"].format("YYYY-MM-DD") + " - " + note["End Date"].format("YYYY-MM-DD"), note["Start Date"].format("YYYY-MM-DD")))
-  World Dates: if(!note["In-World Start Date"], "", if(note["In-World End Date"], note["In-World Start Date"] + " – " + note["In-World End Date"], note["In-World Start Date"]))
+  Run Date: if(!note["Start Date"], "", if(note["End Date"], note["Start Date"].toString() + " - " + note["End Date"].toString(), note["Start Date"].toString()))
+  World Dates: if(!note["In-World Start Date"], "", if(note["In-World End Date"], note["In-World Start Date"] + " - " + note["In-World End Date"], note["In-World Start Date"]))
 properties:
   file.name:
     displayName: Adventure Name
