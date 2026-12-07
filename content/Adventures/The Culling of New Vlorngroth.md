@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-11-04T14:04:08.043Z
-modified: 2026-11-04T14:02:02.308Z
-published: 2026-11-04T14:02:02.308Z
+modified: 2026-12-07T01:56:01.504Z
+published: 2026-12-07T01:56:01.504Z
+socialImage: z_assets/church_of_lathander.png
 DM: Jordan
 Platform:
   - Foundry
@@ -33,7 +34,9 @@ Classes:
   - Warlock
   - Cleric
   - Wizard
+image: church_of_lathander.png
 ---
+
 
 > [!infobox|right]
 >
@@ -58,7 +61,7 @@ Classes:
 
 # Adventure Premise
 
-Rebellion stirs within the conquered city formerly known as Fordsfaire. These lowly dissenters continue to be a stake in the heart of newly appointed lord mayor, [[Count Calloway Duskveil]]. If the city is to live up to its updated name— [[New Vlorngroth]], then these rebels must be purged from the city… permanently.
+Rebellion stirs within the conquered city formerly known as Fordsfaire. These lowly dissenters continue to be a stake in the heart of newly appointed lord mayor, [[Count Calloway Duskveil]]. If the city is to live up to its updated name—[[New Vlorngroth]], then these rebels must be purged from the city… permanently.
 
 As the Count's most faithful familiars, you have been tasked with infiltrating a secret rebel meeting on the auspicious eve of the [[Revenancer's Revel]], a drow celebration of necromantic magic.
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-12-17T14:10:20.210Z
-modified: 2026-03-19T12:46:45.196Z
-published: 2026-03-19T12:46:45.196Z
+modified: 2026-12-07T01:50:44.697Z
+published: 2026-12-07T01:50:44.697Z
 DM: Gorrie
 Platform:
   - Foundry
@@ -33,33 +33,30 @@ Classes:
   - Paladin
   - Monk
   - Rogue
+image:
 ---
 
 # Details
-
 - **DM**: Gorrie
 - **Platform:** Foundry
 - **Sessions:** 2
-- **Run Dates:** 2025-11-06 -
-- **In-World Dates:**  -
+- **Run Dates:** 2025-11-06 - 
+- **In-World Dates:**  - 
 
 # Adventure Premise
-
 - Adventure Premise goes here.
 
 # Session Outline (remove this before publishing)
-
 - 3-4 bullet outline of session
 
 # Outcomes
-
 - List of adventure outcomes
 
 # Players & Characters
-
 | Player              | Character Name         | Race              | Class               |
 | ------------------- | ---------------------- | ----------------- | ------------------- |
 | Austin | Doorman | Warforged | Monk |
 | Jordan | Boscoviax Duehunter | Dragonborn | Paladin |
 | Bishop | Ka'Rel Markz | Dwarf | Monk |
 | Mike Doom | Jaguar | Tabaxi | Rogue |
+

@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2025-07-25T18:10:28.000Z
-modified: 2026-09-13T02:16:17.849Z
-published: 2026-09-13T02:16:17.849Z
+modified: 2026-12-07T01:50:15.277Z
+published: 2026-12-07T01:50:15.277Z
+socialImage: z_assets/Forge_dingon.png
 DM: Jordan
 Platform: Roll20
 Sessions: 1
@@ -34,42 +35,37 @@ Classes:
   - Fighter
   - Warlock
   - Rogue
+image: Forge_dingon.png
 ---
 
-> [!infobox|right]
->
+ > [!infobox|right]
 > ## Vlorngroth - The Forge of Dingon
->
 > ![[z_assets/Forge_dingon.png|500]]
->
 > > [!caption|center]
 > > The moldering Forge of Dingon
 >
-> ## Details
+>## Details
 >
 > **DM**: Jordan
->
+> 
 > **Platform**: Roll20
->
+> 
 > **Sessions**: 1
->
+> 
 > **Run Dates**: 2023-08-17
->
+> 
 > **In-World Dates**: 264-02-03
 
 # Adventure Premise
-
 Upstart duergar rebels led by one-time Inquisitor Initiate [[Dyksin Poosie]] have spoken out against [[High Lord Jorad Kranicz]]'s "rampant disregard of duergar culture".
 
 Dyksin and his fellow traitors are holed up at the Forge of Dingon, and initial reports indicate that their position is lightly fortified. They must be dealt with swiftly before they rally more disgruntled, disloyal duergar to their side.
 
 # Outcomes
-
 - Despite its significance as a duergar heritage site, the Forge of Dingon was host to a bloodbath as Inquisitors clashed with the traitorous duergar rebels, killing them all.
 - The victorious Inquisitors found and explored a newly dug tunnel leading to the surface, seemingly dug as an escape route by the duergar. This could be of use in the coming Surface Invasion.
 
 # Players & Characters
-
 | Player              | Character Name         | Ancestry          | Class               |
 | ------------------- | ---------------------- | ----------------- | ------------------- |
 | Bishop | Alela | Drow | Paladin |

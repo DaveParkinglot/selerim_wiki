@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-12-17T14:10:20.210Z
-modified: 2026-03-19T12:46:22.935Z
-published: 2026-03-19T12:46:22.935Z
+modified: 2026-12-07T01:49:25.485Z
+published: 2026-12-07T01:49:25.485Z
 DM: Bishop
 Platform: Foundry
 Sessions: 1
@@ -32,33 +32,30 @@ Classes:
   - Cleric
   - Cleric
   - Druid
+image:
 ---
 
 # Details
-
 - **DM**: Bishop
 - **Platform:** Foundry
 - **Sessions:** 1
-- **Run Dates:** 2025-01-14 -
-- **In-World Dates:**  -
+- **Run Dates:** 2025-01-14 - 
+- **In-World Dates:**  - 
 
 # Adventure Premise
-
 - Adventure Premise goes here.
 
 # Session Outline (remove this before publishing)
-
 - 3-4 bullet outline of session
 
 # Outcomes
-
 - List of adventure outcomesj
 
 # Players & Characters
-
 | Player              | Character Name         | Race              | Class               |
 | ------------------- | ---------------------- | ----------------- | ------------------- |
 | Jordan | Montius "Monty" Landucci | Human | Fighter |
 | Ethan | Beebon Gluv | Human | Cleric |
 | Tim | Fenro "Tiny" Johnson | Firbolg | Cleric |
 | Gorrie | Swampy Moonshine | Satyr | Druid |
+

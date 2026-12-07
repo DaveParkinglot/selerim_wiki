@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2025-07-25T18:10:28.000Z
-modified: 2026-09-13T02:15:38.201Z
-published: 2026-09-13T02:15:38.201Z
+modified: 2026-12-07T01:47:32.888Z
+published: 2026-12-07T01:47:32.888Z
+socialImage: z_assets/hidden_hoard.png
 DM: Jordan
 Platform: Foundry
 Sessions: 1
@@ -30,40 +31,35 @@ Classes:
   - Fighter
   - Barbarian
   - Rogue
+image: hidden_hoard.png
 ---
 
-> [!infobox|right]
->
+ > [!infobox|right]
 > ## The Hidden Hoard of Winchester Bone
->
 > ![[z_assets/hidden_hoard.png|500]]
->
 > > [!caption|center]
 > > Bone's hidden hoard, complete with decorative skeletons
 >
-> ## Details
+>## Details
 >
 > **DM**: Jordan
->
+> 
 > **Platform**: Foundry
->
+> 
 > **Sessions**: 1
->
+> 
 > **Run Dates**: 2024-02-17
->
+> 
 > **In-World Dates**: 263-09-05
 
 # Adventure Premise
-
 Bone Tavern is failing, and [[Captain Winchester Bone]] needs to remain solvent in his retirement years. Retrieve his hoard of treasure, which is hidden in a quiet cove to the south.
 
 # Outcomes
-
 - The Drakes, as the party began calling themselves, carefully navigated the trap-filled corridors of Bone Cove to find the hidden hoard.
 - Captain Winchester Bone now has the cash flow he needs to maintain his exorbitant lifestyle, and Bone Tavern won't go underwater anytime soon!
 
 # Players & Characters
-
 | Player              | Character Name         | Ancestry          | Class               |
 | ------------------- | ---------------------- | ----------------- | ------------------- |
 | Ethan | Fingus Bingus | Half-Elf | Bard |

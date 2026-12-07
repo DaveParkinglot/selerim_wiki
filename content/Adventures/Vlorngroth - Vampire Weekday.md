@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2025-10-03T14:23:37.000Z
-modified: 2026-10-07T23:23:25.040Z
-published: 2026-10-07T23:23:25.040Z
+modified: 2026-12-07T01:50:34.233Z
+published: 2026-12-07T01:50:34.233Z
+socialImage: z_assets/duskveil_keep.png
 DM: Jordan
 Platform: Foundry
 Sessions: 1
@@ -30,35 +31,32 @@ Classes:
   - Cleric
   - Warlock
   - Warlock
+image: duskveil_keep.png
 ---
 
-> [!infobox|right]
->
+
+ > [!infobox|right]
 > ## Vlorngroth - Vampire Weekday
->
 > ![[z_assets/duskveil_keep.png|500]]
->
 > > [!caption|center]
 > > Duskveil Keep
 >
-> ## Details
+>## Details
 >
 > **DM**: Jordan
->
+> 
 > **Platform**: Foundry
->
+> 
 > **Sessions**: 1
->
+> 
 > **Run Dates**: 2025-10-29
->
+> 
 > **In-World Dates**: 265-11-13
 
 # Adventure Premise
-
 While he is abroad, [[Count Calloway Duskveil]] has commanded his lowly familiars to deep clean and revamp the dusty decor in his shadowy manor, Duskveil Keep.
 
 # Outcomes
-
 - Morbus, the Count's most loyal familiar, was turned to mince meat by a glassbone horror while handing out chores, and the familiars had to retrieve Count Duskveil's chore list from his remains.
 - The familiars defeated a glassbone horror of [[Tharizdun|Tharizdun]] by destroying the cursed mirror it was bound to.
 - The familiars discovered a strange dagger, an ancient implement of Tharizdun, and Nemata picked it up for safekeeping.
@@ -68,7 +66,6 @@ While he is abroad, [[Count Calloway Duskveil]] has commanded his lowly familiar
 - Each familiar received a Cortex Band in appreciation of their hard work, and their efforts may have even brought Coach Cortex closer to sanity... though he still seemed extremely erratic.
 
 # Players & Characters
-
 | Player              | Character Name         | Ancestry          | Class               |
 | ------------------- | ---------------------- | ----------------- | ------------------- |
 | Bishop | Nemata | Duergar | Fighter |

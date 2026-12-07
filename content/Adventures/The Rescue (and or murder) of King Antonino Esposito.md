@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-08-13T11:47:45.000Z
-modified: 2026-10-08T23:51:45.396Z
-published: 2026-10-08T23:51:45.396Z
+modified: 2026-12-07T01:49:52.825Z
+published: 2026-12-07T01:49:52.825Z
+socialImage: z_assets/the_astral_rescue.png
 DM: Ethan
 Platform: Foundry
 Sessions: 1
@@ -21,37 +22,33 @@ Characters:
   - "[[Hector Fanto-Domingo]]"
   - "[['Playing Card' Murphy|\"Playing Card\" Murphy]]"
   - "[[Bobby Dismorphia|Astral Bobby]]"
+image: the_astral_rescue.png
 ---
 
-> [!infobox|right]
->
+ > [!infobox|right]
 > ## The Rescue (and or murder) of King Antonino Esposito
->
 > ![[z_assets/the_astral_rescue.png|300]]
->
 > > [!caption|center]
 > > Jaemee's dissertation Spelljammer ferries [[Player Characters/The Stacked Deck/index|The Stacked Deck]] toward [[Lord Zalvidar Batista]]'s Astral Island
 >
-> ## Details
+>## Details
 >
 > **DM**: Ethan
->
+> 
 > **Platform**: Foundry
->
+> 
 > **Sessions**: 1
->
+> 
 > **Run Dates**: 2026-08-12
->
+> 
 > **In-World Dates**: 266-11-23 - 266-11-26
 
 ## Adventure Premise
-
-Rumor is spreading across the [[Factions/Kingdom of Tiialia/index|Tiialia]] that [[Antonino Esposito|King Antonino Esposito I]] has been murdered in [[Batistallas]] by "Yi-Ti" belonging to some reborn [[Corrodreth]]. Others say that the king WAS a snake guy! A few even claim that it wasn't the king at all that was murdered, but an impersonator... Few are sure of where the truth lies. However, you know the truth (or some shred of it)—shared to you by a dying Ambassador “Tiny” Timmy Trebles--that King Antonino Esposito is being held captive by [[Lord Zalvidar Batista]] in his manor at the footsteps of the Bleeding Peaks for some sinister, impending purpose.
+Rumor is spreading across the [[Factions/Kingdom of Tiialia/index|Tiialia]] that [[Antonino Esposito|King Antonino Esposito I]] has been murdered in [[Batistallas]] by "Yi-Ti" belonging to some reborn [[Corrodreth]]. Others say that the king WAS a snake guy! A few even claim that it wasn't the king at all that was murdered, but an impersonator... Few are sure of where the truth lies. However, you know the truth (or some shred of it)—shared to you by a dying Ambassador “Tiny” Timmy Trebles--that King Antonino Esposito is being held captive by [[Lord Zalvidar Batista]] in his manor at the footsteps of the Bleeding Peaks for some sinister, impending purpose. 
 
 It looks like it is all up to you, and perhaps some familiar friends, to save the king and maybe even save (or destroy) Tiialia itself. Will you take up the call to save the king?
 
 ## Outcomes
-
 In his dying, gabagoul-scented breath, Ambassador "Tiny" Timmy Treble informed the Stacked Deck that Zalvidar Batista is part of a dastardly plot in cahoots with the [[Legion of DOOM]] and aligned Neo-Corrodreth fanatics. [[Player Characters/The Stacked Deck/index|The Stacked Deck]]'s actions in killing the fake yuan-ti King Antonino Esposito and his cohort has perhaps upended a key element of their plans, whatever they may be. But it has also created a scene of chaos. Word is spreading across Tiallia that the king has been killed, or perhaps the king was a yuan-ti? Or maybe a yuan-ti was impersonating the king? However, the Stacked Deck know at least the partial truth, communicated to you by Ambassador Treble—the real King Antonino Esposito is being held captive by Zalvidar Batista at his estate in the foothills of the **Bleeding Peaks**. Using directions given to them by the Grassy Knoll, The Stacked Deck make haste toward the estate atop the royal steeds you requisitioned from the fake king’s carriage. As they approach the estate on the outskirts of Batistallas, they see the violet bleed becoming ever thicker about them, and they feel a sense of doom. What’s more, over the roar of thunder coming from the distant peaks they also hear quite the commotion.
 
 As they enter through the open front gate to the estate, they pass by multiple slain yuan-ti, drow, and Batista guards. As they approach the estate, they see an enormous swirling, violet portal that seems to be consuming the very estate itself. And engaged in in a flurry of activity in front of the portal are none other than a contingent of Ruzian freedom fighters, led by [[Alejandro Ruz]] and [[General Ernesto de la Sern]].
@@ -77,7 +74,6 @@ Right behind them, a mysterious figure appears. Their eyes burn a shade of blue 
 
 **Challenge 2**
 As the colors subside, they find themselves placed around a great table made of pure, shining crystal. Outside of some casual observers, you spot some familiar faces. They see…
-
 - Big Thistle, whose party’s spot in the Gran Coliseo de la Ruz the Stacked Deck stole to gain access to the Ruzian leaders.
 - Mervin “The Mayor” Bissell – the fixer for the Batista family who you murdered at Roberto’s birthday party and whose note you then stole which described the coming Batistan invasion of Isla Ruz.
 - The Acolyte of New Corrodreth, whose disguise as King Esposito was exposed by the Stacked Deck (who subsequently murdered him).
@@ -106,9 +102,9 @@ Faustia: “I died serving the true lineage of Tiallia, the Fanto-Domingo lineag
 Nico: “Esposito, more like Espo-fuck your mother, you know what I’m saying? And frankly, sources tell me that [[Lord Draco Landucci|Lord Landucci]] is stable, please God. When this is all over the Fanto-Domingos are gonna be dancing on your grave and the grave of any soldier (or child for that matter) that gets in our way!”
 The group gets the sense that these Fanto-Domingos are totally unrepentant in their ways and still seek to undermine the Tiiallan order.
 Treble: “Does anyone here today have any words to speak for or against these accused conspirators? If you see honor or treachery in their words, speak now or allow the justice of Tiallia to fall upon them!”
-Hector reluctantly chooses Tiialia over his cousins.
+Hector reluctantly chooses Tiialia over his cousins. 
 
-Ambassador Treble: "Listen, I’m not one to hold a kid responsible for the actions of his family—God knows my uncle didn’t do me or his four wives any favor. Imma be real with you, kid, Tiialia needs some stability, and we could use a real Fanto-Domingo that’s willing to be a team player for the king. That’s why I’ve decided to grant you a pardon for your family’s crimes and declare you as the new head of House Fanto-Domingo. All that’s missing is the signature of the king.”
+Ambassador Treble: "Listen, I’m not one to hold a kid responsible for the actions of his family—God knows my uncle didn’t do me or his four wives any favor. Imma be real with you, kid, Tiialia needs some stability, and we could use a real Fanto-Domingo that’s willing to be a team player for the king. That’s why I’ve decided to grant you a pardon for your family’s crimes and declare you as the new head of House Fanto-Domingo. All that’s missing is the signature of the king.” 
 
 Ambassador Treble leans in toward Hector and hands him the pardon “So, uh, do you think you and your little crew could get that taken care of, kid?”' As he says this, the scene swirls into a myriad of colors. The adventurers hear Jaemee yelling “Alright, folks, looks like we’re clear of that astral storm, is everyone alright?”
 
@@ -131,10 +127,11 @@ As they regain consciousness, The Stacked Deck, along with King Antonino Esposit
 It seems the party has saved Tiialia from immanent invasion but left the Tallwoods and surrounding country exposed.
 
 ## Players & Characters
-
 | Player              | Character Name                                   | Ancestry | Class     |
 | ------------------- | ------------------------------------------------ | -------- | --------- |
 | Mike Doom | [[Knight of Confidence]]                         | Human    | Fighter   |
 | Jordan | [[Hector Fanto-Domingo]]                         | Human    | Barbarian |
 | Devin | [['Playing Card' Murphy\|"Playing Card" Murphy]] | Human    | Rogue     |
 | Peter | [[Bobby Dismorphia\|Astral Bobby]]               | Orc      | Fighter   |
+
+
