@@ -5,9 +5,14 @@ filters:
     - file.folder.contains("Adventures")
     - '!file.fullname.endsWith("base")'
     - "!file.path.startsWith(\"Jordan's Notes\")"
+formulas:
+  Run Date: if(!note["Start Date"], "", if(note["End Date"], note["Start Date"].format("YYYY-MM-DD") + " - " + note["End Date"].format("YYYY-MM-DD"), note["Start Date"].format("YYYY-MM-DD")))
+  World Dates: if(!note["In-World Start Date"], "", if(note["In-World End Date"], note["In-World Start Date"] + " – " + note["In-World End Date"], note["In-World Start Date"]))
 properties:
   file.name:
     displayName: Adventure Name
+  formula.World Dates:
+    displayName: World Date
 views:
   - type: table
     name: Adventure Log
@@ -35,10 +40,14 @@ views:
       note.Sessions: 113
   - type: cards
     name: Cards
+    order:
+      - file.name
+      - formula.Run Date
+      - formula.World Dates
     sort:
       - property: Start Date
         direction: DESC
     image: note.image
     imageAspectRatio: 0.5
-    cardSize: 160
+    cardSize: 250
     imageFit: contain
