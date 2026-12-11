@@ -150,8 +150,8 @@ plugins:
       width: 1200
       height: 630
       defaultTitle: Selerim Wiki
-      defaultDescription: No description provided
-      useGeneratedDescription: false
+      defaultDescription: 
+      useGeneratedDescription: true
       imageFormat: webp # or jpeg
   - source: "@quartz-community/cname"
     enabled: true
