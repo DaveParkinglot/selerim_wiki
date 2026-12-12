@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-13T11:47:45.000Z
-modified: 2026-12-07T01:49:52.825Z
-published: 2026-12-07T01:49:52.825Z
+modified: 2026-12-12T03:55:31.049Z
+published: 2026-12-12T03:55:31.049Z
 socialImage: z_assets/the_astral_rescue.png
 DM: Ethan
 Platform: Foundry
@@ -113,7 +113,7 @@ The party reappears on Jaemee’s Astral Dissertation Ship, and see a looming As
 
 They enter into the upper story overlooking a large hall, along these long balconies they find several other figure wearing the same cloaks as them all. At one end of the hall they see a large, pulsing artifact. At the other end of the hall, they see Antonino Esposito, restrained to a large slab, with none other than the Eternal Lord Zalvidar Batista standing quietly behind the slab. Standing in front of the slab, is a figure which some in the party take a moment to recognize. It is none other than the largest, most Reanimated Corpse of [[Carlos 'Lucky' Luciano|Carlos "Lucky" Luciano]]—the famous bruiser for the Batista Family that has now been killed twice by The Stacked Deck. To his right, hovering by a large switch, stands an imposing yuan-ti not dissimilar from the one that was imitating Mayor Connolly in Batistallas. He speaks as they enter the room.
 
-“Tonight we honor the ancient bonds that unite the the Eternal Lord Batista and Corrodreth Reborn—a bond born in millennia past in the land of [[Dreth]]! The Eternal Lord has bestowed on us an Astral Conduit that will connect our banished brethren directly onto the unsuspecting and unworthy so called “Kingdom of Tiialia.” And in exchange, we have delivered unto the Eternal Lord Tiialia’s King so that his life force might sustain the Eternal Lord. Let the transference BEGIN!”
+“Tonight we honor the ancient bonds that unite the the Eternal Lord Batista and Corrodreth Reborn—a bond born in millennia past in the land of [[Worldbuilding/Lore/Dreth]]! The Eternal Lord has bestowed on us an Astral Conduit that will connect our banished brethren directly onto the unsuspecting and unworthy so called “Kingdom of Tiialia.” And in exchange, we have delivered unto the Eternal Lord Tiialia’s King so that his life force might sustain the Eternal Lord. Let the transference BEGIN!”
 
 And with that, the yuan-ti slams down on the lever, which emits a large thunderous boom as light being to emanate between Lord Batista and King Esposito. As this happens the Eternal Lord Batista’s eyes close as if in trance, and he begins to rise off the floor, suspended in a dazzling light that seems to roll between him and the King like waves. The Lord keeps siphoning HP from the King until this is resolved.
 

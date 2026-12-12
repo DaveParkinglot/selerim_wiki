@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-04T14:50:43.511Z
-modified: 2026-12-04T12:16:50.046Z
-published: 2026-12-04T12:16:50.046Z
+modified: 2026-12-09T23:11:14.929Z
+published: 2026-12-09T23:11:14.929Z
 born: 215
 Ancestry:
   - Half-Elf
@@ -59,4 +59,5 @@ Since exiting the employment of Captain Bone, Purt has become addicted to "[[Anc
 | -------------------------------------------- | ----------------- |
 | [[Captain Winchester Bone\|Winchester Bone]] | Former Captain    |
 | [[Detzin Stringwisp]]                        | Loan Shark Victim |
+| [[Jes Sterner]]                              | Daughter          |
 

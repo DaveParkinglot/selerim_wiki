@@ -1,10 +1,10 @@
 ---
 publish: true
 aliases:
-  - The Winter Huntsman
+  - Winter Huntsman
 created: 2025-12-10T00:17:17.000Z
-modified: 2026-10-08T14:05:33.058Z
-published: 2026-10-08T14:05:33.058Z
+modified: 2026-12-07T14:25:21.057Z
+published: 2026-12-07T14:25:21.057Z
 born: -10000
 Ancestry: Archfey
 Gender: Male
