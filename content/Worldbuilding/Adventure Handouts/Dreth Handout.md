@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-13T20:17:24.617Z
-published: 2026-12-13T20:17:24.617Z
+modified: 2026-12-13T20:26:27.264Z
+published: 2026-12-13T20:26:27.264Z
 ---
 # Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned in ancient times by an all-but forgotten god. In its subterranean settlements, you will find that the deadliest profession of all is that of the Delver—those who bring the monthly tribute for the supplicants of the [[Dreth Sultanate]].
+![[z_assets/dreth_landingpage.png|600]]
 
 Your character is a brave, cooperative member of a team of Delvers based in the town of [[Respite]]. You will soon embark on your first delve, down down into the depths. Prepare to spelunk frozen caverns, explore ruined strongholds, and discover lost tombs as you navigate the forgotten vestiges of this doomed realm.
 
