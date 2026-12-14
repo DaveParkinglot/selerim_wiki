@@ -7,8 +7,8 @@ aliases:
   - Marrow Dust
   - Arcane Cocaine
 created: 2026-03-24T15:06:13.636Z
-modified: 2026-10-15T13:48:47.242Z
-published: 2026-10-15T13:48:47.242Z
+modified: 2026-12-14T12:54:05.727Z
+published: 2026-12-14T12:54:05.727Z
 Author: Jordan
 ---
 
@@ -24,7 +24,7 @@ A drug of many names, the dried marrow of the ancient dragons killed in the [[Ge
 - ADM
 
 
-It is a powerful upper that can result in dangerous wild magic surges, depending on the user's constitution.
+It is a powerful upper that can result in dangerous wild magic surges, depending on the user's constitution. Due to its prevalence in the region near [[Mitlin]], D.D.A.R.E (Dragon Dust Abuse Resistance Education) is a mandatory part of the education curriculum.
 
 The elves of Mitlin have discovered that the magical properties are similar to that of the [[Violet Bleed]], however, study of the Substance is prohibited by Mitlin's conservative religious faction, the [[Dragon Faithful]].
 

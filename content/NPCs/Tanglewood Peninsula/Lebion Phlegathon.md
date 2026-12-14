@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-07-21T15:30:44.000Z
-modified: 2026-10-08T14:09:18.080Z
-published: 2026-10-08T14:09:18.080Z
+modified: 2026-12-14T12:52:21.109Z
+published: 2026-12-14T12:52:21.109Z
 born: 136
 Ancestry: Elf
 Gender: Male
@@ -11,7 +11,7 @@ Location:
 Role:
   - Lead Ranger
 Affiliation:
-  - Rangers of Mitlin
+  - "[[Mitlin Rangers]]"
 Appearances:
   - "[[The High Rollers Campaign]]"
   - "[[Kindlethicket - Envoys of Mitlin]]"
@@ -36,7 +36,7 @@ Author: Jordan
 > 
 > **Role**: Lead Ranger
 > 
-> **Affiliation:** Rangers of Mitlin
+> **Affiliation:** [[Mitlin Rangers|Mitlin Rangers]]
 > 
 > **Appearances:** [[Adventures/The High Rollers Campaign.md|The High Rollers Campaign]], [[Adventures/Kindlethicket - Envoys of Mitlin.md|Kindlethicket - Envoys of Mitlin]], [[Adventures/Kindlethicket - The Winter Hunt.md|Kindlethicket - The Winter Hunt]], [[Adventures/The Marrowsucker Contract.md|The Marrowsucker Contract]]
 > 
