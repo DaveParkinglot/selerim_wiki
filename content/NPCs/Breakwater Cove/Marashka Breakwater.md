@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-07-25T15:17:12.000Z
-modified: 2026-10-08T14:05:17.666Z
-published: 2026-10-08T14:05:17.666Z
+modified: 2026-12-14T19:54:11.818Z
+published: 2026-12-14T19:54:11.818Z
 tags:
   - Breakwater-Cove
 born: 177
@@ -15,7 +15,6 @@ Role:
   - Master Gunner
 Affiliation:
 Appearances:
-  - "[[The Crimsonclaw Bounty]]"
 Status: Alive
 Author: Jordan
 ---
@@ -37,7 +36,7 @@ Author: Jordan
 > 
 > **Affiliation:** \-
 > 
-> **Appearances:** [[Adventures/The Crimsonclaw Bounty.md|The Crimsonclaw Bounty]]
+> **Appearances:** \-
 > 
 > **Status:** Alive
 
