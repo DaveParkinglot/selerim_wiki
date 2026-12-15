@@ -3,9 +3,9 @@ publish: true
 aliases:
   - Chum
 created: 2026-12-14T12:47:51.807Z
-modified: 2026-12-14T12:55:50.032Z
-published: 2026-12-14T12:55:50.032Z
-born: 245
+modified: 2026-12-15T12:37:11.348Z
+published: 2026-12-15T12:37:11.348Z
+born: 146
 Ancestry:
   - Halfling
   - Elf
@@ -29,7 +29,7 @@ Author:
 > ![[z_assets/chumbawumba_elaris-buckethead.png|300]]
 > ## Details
 > 
-> **Age:** 21 years
+> **Age:** 120 years
 > 
 > **Ancestry**: Halfling, Elf
 > 
