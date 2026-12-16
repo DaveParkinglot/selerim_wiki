@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-16T16:09:59.664Z
-published: 2026-12-16T16:09:59.664Z
+modified: 2026-12-16T16:14:23.834Z
+published: 2026-12-16T16:14:23.834Z
 ---
 # Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 
@@ -39,7 +39,7 @@ https://www.thearcanelibrary.com/products/shadowdark-rpg-quickstart-set-pdf.
 
 Now, before we venture out to delve the depths of Dreth, I call upon you to read, to internalize, and to always remember THE PACT. 
 > [!NOTE|bg-c-gray no-i] THE PACT
-> You and your players are gaming together to have fun, prop each other up, and strengthen bonds. This is The Pact. 
+> You and your fellows are gaming together to have fun, prop each other up, and strengthen bonds. This is The Pact. 
 > 
 > The Pact is often unspoken and unseen, but it is always felt. 
 > 
@@ -49,6 +49,5 @@ Now, before we venture out to delve the depths of Dreth, I call upon you to read
 > 
 > Decisions made to defend The Pact are always good ones.
 > 
-> > [!caption] Title
->>  *As copied verbatim from the Shadowdark RPG rulebook*
-
+> > [!caption]
+>>  *As copied nearly verbatim from the Shadowdark RPG rulebook*
