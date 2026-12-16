@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-14T17:15:56.956Z
-published: 2026-12-14T17:15:56.956Z
+modified: 2026-12-16T15:41:41.176Z
+published: 2026-12-16T15:41:41.176Z
 ---
 # Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 

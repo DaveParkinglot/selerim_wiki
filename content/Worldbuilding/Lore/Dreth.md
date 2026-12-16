@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-07T23:53:26.000Z
-modified: 2026-12-12T03:02:55.953Z
-published: 2026-12-12T03:02:55.953Z
+modified: 2026-12-16T15:42:04.781Z
+published: 2026-12-16T15:42:04.781Z
 Author: Jordan
 aliases:
 ---
@@ -12,7 +12,7 @@ aliases:
 
 >[!caption]
 > ![[z_assets/malyks_rimespire.png|cover]]
- Malyk's Rimespire, center of the ever-circling storm
+ Malyk's Rimespire, center of the Ever-Circling Storm
 
 Smaller in size than its neighboring [[Living Realms|Living Realm]], Dreth is located far to the west of the [[Summer Lands]]. Geographically, these realms are each other's closest neighbors, yet their environs and cultures could not be further apart.
 
