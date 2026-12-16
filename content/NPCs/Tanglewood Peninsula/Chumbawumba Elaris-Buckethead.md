@@ -38,7 +38,7 @@ Author:
 > 
 > **Location**: [[Places/Mitlin.md|Mitlin]], [[Places/Crabbley.md|Crabbley]]
 > 
-> **Role**: Druid
+> **Role**: Druid, Guide
 > 
 > **Affiliation:** [[Mitlin Rangers|Mitlin Rangers]]
 > 
