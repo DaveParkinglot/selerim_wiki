@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-16T15:41:41.176Z
-published: 2026-12-16T15:41:41.176Z
+modified: 2026-12-16T16:04:10.182Z
+published: 2026-12-16T16:04:10.182Z
 ---
 # Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 
@@ -22,8 +22,8 @@ The following is considered common knowledge in Dreth and would be known by your
 - Necropolises and temples to lost gods lie dormant, waiting to be looted by Delvers—or to be discovered by new worshippers.
 
 # Character Creation Guidelines
-- We will use the gauntlet approach for character creation, as noted below. 
-- Character creation in Shadowdark is much simpler than D&D. In general, your character's stats and abilities are generated randomly.
+- Character creation in Shadowdark is far simpler than D&D. In general, your character's stats and abilities are generated randomly.
+- We will use Shadowdark's "gauntlet" approach for character creation, as noted below.
 
 ## THE GAUNTLET 
 - Players are encouraged to use random generation to create four 0-level characters each. Random generation prevents "build tuning" and over-investing in any single character, because The Gauntlet is DEADLY!
@@ -34,5 +34,21 @@ The following is considered common knowledge in Dreth and would be known by your
 At any time, a player or the DM can ask to stop the current conversation, break character, and address the situation. This can be used for anything from “I really don’t like this thing in the game” to “I don’t understand why we’re in this dungeon”. Use it freely to clarify the direction of the game and address any concerns.
 
 # Rules Reference
-- A free copy of the Shadowdark RPG quickstart guide is available for download here: https://www.thearcanelibrary.com/products/shadowdark-rpg-quickstart-set-pdf
-- A copy of this will also be available in Foundry in the Journals menu.
+A free copy of the Shadowdark RPG quickstart guide is available for download via the link below. A copy will also be available in Foundry in the Journals menu.
+https://www.thearcanelibrary.com/products/shadowdark-rpg-quickstart-set-pdf. 
+
+Now, before we venture out to delve the depths of Dreth, I call upon you to read, to internalize, and to always remember THE PACT. 
+> [!NOTE|c-purple] THE PACT
+> You and your players are gaming together to have fun, prop each other up, and strengthen bonds. This is The Pact. 
+> 
+> The Pact is often unspoken and unseen, but it is always felt. 
+> 
+> It is based on goodwill, respect, and fellowship.
+> 
+> Its enemies are selfishness, antagonism, and arrogance. 
+> 
+> Decisions made to defend The Pact are always good ones.
+> 
+> > [!caption] Title
+>>  *As copied verbatim from the Shadowdark RPG rulebook*
+
