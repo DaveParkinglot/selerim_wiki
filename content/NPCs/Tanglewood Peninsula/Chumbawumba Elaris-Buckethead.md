@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Chum
 created: 2026-12-14T12:47:51.807Z
-modified: 2026-12-15T12:37:11.348Z
-published: 2026-12-15T12:37:11.348Z
+modified: 2026-12-16T13:03:43.094Z
+published: 2026-12-16T13:03:43.094Z
 born: 146
 Ancestry:
   - Halfling
@@ -15,6 +15,7 @@ Location:
   - "[[Crabbley]]"
 Role:
   - Druid
+  - Guide
 Affiliation:
   - "[[Mitlin Rangers]]"
 Appearances:
