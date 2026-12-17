@@ -4,8 +4,8 @@ aliases:
   - White Grove Academy
 title: White Grove, Magic Academy
 created: 2023-09-02T13:45:40.000Z
-modified: 2026-10-08T23:49:38.038Z
-published: 2026-10-08T23:49:38.038Z
+modified: 2026-12-17T13:40:12.013Z
+published: 2026-12-17T13:40:12.013Z
 tags:
   - Settlement
 Type:
@@ -19,7 +19,7 @@ Appearances:
   - "[[White Grove - Summer Vacation]]"
   - "[[Escape from the Fathomless Vault]]"
 marker:
-  - coordinates: 555, 680
+  - coordinates: 558, 680
     icon: fa7-solid:university
     colour: "#0000ff"
     minZoom: -4

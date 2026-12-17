@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-16T16:25:58.737Z
-published: 2026-12-16T16:25:58.737Z
+modified: 2026-12-17T16:44:36.842Z
+published: 2026-12-17T16:44:36.842Z
 ---
 # Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 
@@ -33,10 +33,15 @@ The following is considered common knowledge in Dreth and would be known by your
 # Pause!
 At any time, a player or the DM can ask to stop the current conversation, break character, and address the situation. This can be used for anything from “I really don’t like this thing in the game” to “I don’t understand why we’re in this dungeon”. Use it freely to clarify the direction of the game and address any concerns.
 
-# Rules Reference
-A free copy of the Shadowdark RPG quickstart guide is available for download via the link below. A copy will also be available in Foundry in the Journals menu.
+# Rules and Expectations
+A free copy of the Shadowdark RPG Player Quickstart guide is available for download via the link below. A copy will also be made available in Foundry in the Journals menu.
 https://www.thearcanelibrary.com/products/shadowdark-rpg-quickstart-set-pdf. 
 
+We will all enjoy this game more if you individually read pages 7-9 of the Player Quickstart guide before we play. These pages cover the basics of the system, and they take less than 5 minutes to read.
+
+If I can find the time to learn and run this game for you, then you can find the time to read a 3-page document.
+
+## The Pact
 Now, before we venture out to delve the depths of Dreth, I call upon you to read, to internalize, and to always remember THE PACT. 
 > [!NOTE|bg-c-gray no-i] THE PACT
 > You and your fellows are gaming together to have fun, prop each other up, and strengthen bonds. This is The Pact. 

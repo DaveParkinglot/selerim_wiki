@@ -2,8 +2,8 @@
 publish: true
 title: Crabbley, Fishing Village
 created: 2025-09-17T16:39:25.000Z
-modified: 2026-10-08T15:13:35.053Z
-published: 2026-10-08T15:13:35.053Z
+modified: 2026-12-17T12:38:41.546Z
+published: 2026-12-17T12:38:41.546Z
 tags:
   - Tanglewood-Peninsula
   - Settlement
