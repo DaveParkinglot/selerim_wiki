@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-17T16:44:36.842Z
-published: 2026-12-17T16:44:36.842Z
+modified: 2026-12-17T19:14:58.083Z
+published: 2026-12-17T19:14:58.083Z
 ---
 # Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 
@@ -41,8 +41,8 @@ We will all enjoy this game more if you individually read pages 7-9 of the Playe
 
 If I can find the time to learn and run this game for you, then you can find the time to read a 3-page document.
 
-## The Pact
-Now, before we venture out to delve the depths of Dreth, I call upon you to read, to internalize, and to always remember THE PACT. 
+## THE PACT
+Now, before you venture out to delve the depths of Dreth, I call upon you to read, to internalize, and to always remember THE PACT.
 > [!NOTE|bg-c-gray no-i] THE PACT
 > You and your fellows are gaming together to have fun, prop each other up, and strengthen bonds. This is The Pact. 
 > 

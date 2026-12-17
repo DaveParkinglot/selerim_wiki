@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-07-21T15:30:43.000Z
-modified: 2026-10-08T14:07:00.401Z
-published: 2026-10-08T14:07:00.401Z
+modified: 2026-12-17T17:21:07.106Z
+published: 2026-12-17T17:21:07.106Z
 born: 215
 Ancestry:
   - Orc
@@ -42,14 +42,14 @@ Author: Jordan
 > **Status:** Alive
 
 # Overview
-- The hulking, openly gay orc who works as a bouncer at the illustrious Crystal Theatre.
+- The hulking, flamboyant orc who works as a bouncer at the illustrious Crystal Theatre.
 - When you get under the surface, he's just a sweetheart with a love of the arts.
 
 # Attributes
 - **Voice**: Gruff
 - **Traits**: 
-- **Goals:** 
-- **Appearance**: 
+- **Goals:** Wants to be a creative
+- **Appearance**: Overcoat with a red scarf
 
 # Relationships
 
