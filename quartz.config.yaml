@@ -113,7 +113,7 @@ plugins:
       theme: its-theme
       mode: dark
       variation: drowned
-      themeFonts: true
+      themeFonts: false
   - source: "@quartz-community/folder-page"
     enabled: true
     options:
