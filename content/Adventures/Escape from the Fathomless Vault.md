@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-31T13:24:00.000Z
-modified: 2026-12-07T01:43:02.714Z
-published: 2026-12-07T01:43:02.714Z
+modified: 2026-12-17T19:22:38.914Z
+published: 2026-12-17T19:22:38.914Z
 socialImage: z_assets/tome_of_collection.png
 DM: Jordan
 Platform:
@@ -99,7 +99,7 @@ The author of the note claims to be an ally, and wishes to discuss your party's 
 - The boys parleyed with [[Chauncy the Unrepentant]] at the edge of the Umbral Vale, making a Fey Promise to not interfere or attack him while they worked toward a common goal: infiltrating the Fathomless Vault to locate [[Player Characters/The High Rollers/index|The High Rollers]].
 - Chauncy was dodgy about his motives, but he insisted he would not harm the party and that he simply wished to take back "something that The High Rollers stole from him". Chauncy split from the party to search for an entrance to the vault, but he gave them a sending stone to communicate with.
 - [[Temur Octagon]], fearing for his life in the dreaded Umbral Vale, insisted upon hiding inside Bobby's bag of holding, only occasionally coming up for air and light beers.
-- Nearing the ringed city at the center of the Umbral Vale, the boys hear the booming voice of [[Tadeusz]] emanate from the Tome of Collection that Quarf holds: 
+- Nearing the ringed city at the center of the Umbral Vale, the boys heard the booming voice of [[Tadeusz]] emanating from the Tome of Collection:
 > [!Quote|author no-title]
 > "_FAR YOU HAVE TRAVELED,_ <br>
 > _LONG HAVE YOU WANDERED,_ <br>
@@ -118,7 +118,7 @@ The author of the note claims to be an ally, and wishes to discuss your party's 
 - Using Tadeusz's Tome of Collection, the boys and Temur each took turns reading the names of Tzastis' dead followers, written in blood by Tadeusz himself. This severely weakened Tzastis during the battle.
 - Tzastis banished Squeembo back to his plane of origin: the material plane. While banished, Squeembo was free falling from the sky, and as he fell he could see a terrible invasion of cities in the east.
 - The boys slew the Archfey Tzastis on the red carpet of the vault lobby, and as their body began to collapse inward, the magic of the Fathomless Vault began to unravel.
-- The boys retrieved a device from Tzastis, a controller that could teleport them to any. The boys were initially confused by this, but Bobby eventually figured out how to teleport the group to last exhibit in the vault, Exhibit 900: The Spicy Meatball.
+- The boys retrieved a device from Tzastis, a controller that could teleport them to any. The boys were initially confused by this, but Bobby eventually figured out how to teleport the group to the last exhibit in the vault, Exhibit 900: The Spicy Meatball.
 - The exhibit, a facsimile of [[The Spicy Meatball]] on the material plane, contained Tzastis' prized trophies [[Otieno]], [[Francis Greenstrider De Luca]], and [[Lorundil the Wanderer]]. Sitting nearby were also the notable companions of the party [[Eros]] and [[Maldoy]]. All of them were magically paralyzed like taxidermized animals. Curiously, [[Clint Weapon]] was nowhere to be found.
 - Before any of the boys could react, Chauncy double tapped Otieno in the back with his Acheron Crossbow, killing him.
 - Chauncy began to attack the boys, dealing significant damage with his infernal weaponry. He proved a very fearsome opponent, nearly taking down both David and Bobby.
