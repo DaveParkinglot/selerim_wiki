@@ -91,7 +91,7 @@ plugins:
       position: right
       priority: 21
   - source: "@quartz-community/description"
-    enabled: true
+    enabled: false
     order: 70
   - source: "@quartz-community/latex"
     enabled: true
