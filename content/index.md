@@ -7,9 +7,11 @@ description: |-
   —Arctur Execlostrabaum
   Foremost Loremaster of Selerim, Headmaster of White Grove Academy
 created: 2026-04-21T13:58:34.000Z
-modified: 2026-12-18T22:25:40.964Z
-published: 2026-12-18T22:25:40.964Z
+modified: 2026-12-18T22:26:47.789Z
+published: 2026-12-18T22:26:47.789Z
+socialImage: z_assets/summer_lands.webp
 Author: Jordan
+image: summer_lands.webp
 ---
 
 > [!Quote|author no-title]
