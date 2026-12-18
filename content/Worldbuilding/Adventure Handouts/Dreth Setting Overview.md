@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-17T19:14:58.083Z
-published: 2026-12-17T19:14:58.083Z
+modified: 2026-12-18T20:32:58.934Z
+published: 2026-12-18T20:32:58.934Z
 ---
-# Dreth
+# Delvers of Dreth
 [[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 
 
 In the subterranean settlements of Dreth, you will find that the deadliest profession of all is that of the Delver—those fortune-seekers who bring the monthly tribute for the supplicants of the [[Dreth Sultanate]].
@@ -39,7 +39,7 @@ https://www.thearcanelibrary.com/products/shadowdark-rpg-quickstart-set-pdf.
 
 We will all enjoy this game more if you individually read pages 7-9 of the Player Quickstart guide before we play. These pages cover the basics of the system, and they take less than 5 minutes to read.
 
-If I can find the time to learn and run this game for you, then you can find the time to read a 3-page document.
+If I can find the time to learn and run this game for you, then you simply must find the time to read this 3-page document.
 
 ## THE PACT
 Now, before you venture out to delve the depths of Dreth, I call upon you to read, to internalize, and to always remember THE PACT.
