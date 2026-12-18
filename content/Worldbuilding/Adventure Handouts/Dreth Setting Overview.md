@@ -1,10 +1,10 @@
 ---
 publish: true
+description: Dreth is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god.
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-18T22:21:37.599Z
-published: 2026-12-18T22:21:37.599Z
+modified: 2026-12-18T22:24:17.146Z
+published: 2026-12-18T22:24:17.146Z
 socialImage: z_assets/dreth_landingpage.png
-socialDescription: Dreth is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god.
 Author:
   - Jordan
 image: dreth_landingpage.png

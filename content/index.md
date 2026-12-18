@@ -1,9 +1,14 @@
 ---
 publish: true
 title: Welcome to Selerim
+description: |-
+  “The world of Selerim is ever-changing, inconsistent, and seemingly always unfinished.
+  Its histories are neither a science, nor are they exact.”
+  —Arctur Execlostrabaum
+  Foremost Loremaster of Selerim, Headmaster of White Grove Academy
 created: 2026-04-21T13:58:34.000Z
-modified: 2026-12-06T13:39:15.942Z
-published: 2026-12-06T13:39:15.942Z
+modified: 2026-12-18T22:25:40.964Z
+published: 2026-12-18T22:25:40.964Z
 Author: Jordan
 ---
 
