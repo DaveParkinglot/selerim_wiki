@@ -1,11 +1,18 @@
 ---
 publish: true
 created: 2026-12-12T03:55:26.768Z
-modified: 2026-12-18T20:32:58.934Z
-published: 2026-12-18T20:32:58.934Z
+modified: 2026-12-18T22:21:37.599Z
+published: 2026-12-18T22:21:37.599Z
+socialImage: z_assets/dreth_landingpage.png
+socialDescription: Dreth is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god.
+Author:
+  - Jordan
+image: dreth_landingpage.png
 ---
+
+
 # Delvers of Dreth
-[[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god. 
+[[Dreth]] is a dreadful, frostbitten realm whose surface is engulfed by an unceasing ice storm, summoned long ago by an all-but-forgotten god.
 
 In the subterranean settlements of Dreth, you will find that the deadliest profession of all is that of the Delver—those fortune-seekers who bring the monthly tribute for the supplicants of the [[Dreth Sultanate]].
 ![[z_assets/dreth_landingpage.png|600]]
