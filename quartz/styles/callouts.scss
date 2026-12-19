@@ -120,6 +120,11 @@
     --callout-icon: var(--callout-icon-quote);
   }
 
+  &[data-callout="cards"] {
+    --color: var(--secondary);
+    --border: var(--lightgray);
+  }
+
   &.is-collapsed {
     & > .callout-title > .fold-callout-icon {
       transform: rotateZ(-90deg);

@@ -101,6 +101,8 @@ html[saved-theme="dark"] {
   }
 }
 
+
+// Remove bullets from being on the explorer (temp fix)
 .explorer-content *::before,
 .explorer-content *::after {
   content: none !important;
