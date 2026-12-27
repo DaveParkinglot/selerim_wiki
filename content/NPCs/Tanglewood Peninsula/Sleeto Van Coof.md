@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-07-21T15:30:45.000Z
-modified: 2026-10-08T15:13:44.540Z
-published: 2026-10-08T15:13:44.540Z
+modified: 2026-12-21T15:50:48.220Z
+published: 2026-12-21T15:50:48.220Z
 born: 215
 Ancestry: Human
 Gender: Male
@@ -44,13 +44,13 @@ Author: Jordan
 - After his initial heist of [[Beezlebop]]'s woodland manor led to the deaths of most of his crew, Sleeto put together a new crew with [[Hoary Boulder]] and [[Player Characters/The High Rollers/index|The High Rollers]] to heist the mansion. This time it went much better, and for a while he became The High Rollers' eyes and ears in Crabbley.
 
 # Attributes
-- **Voice**: 
+- **Voice**: Whispered, menacing
 - **Traits**: I never stop smiling. Nothing rattles me; I have a lie for every occasion. Few people know the real me.
 - **Goals:** Heaps of coins in a secure vault is all I dream of. I intend to become the leader of the network of smugglers that I belong to.
-- **Appearance**: 
+- **Appearance**: Cloaked and hooded, occasionally disguised
 
 # Relationships
 
-| Name              | Relationship  |
-| ----------------- | ------------- |
-| [[Hoary Boulder]] | Former Leader |
+| Name              | Relationship |
+| ----------------- | ------------ |
+| [[Hoary Boulder]] | Adoptive Son |

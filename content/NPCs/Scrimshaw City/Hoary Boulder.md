@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2025-07-21T15:30:43.000Z
-modified: 2026-10-08T15:13:49.846Z
-published: 2026-10-08T15:13:49.846Z
+modified: 2026-12-21T15:50:22.617Z
+published: 2026-12-21T15:50:22.617Z
 born: 229
 Ancestry:
   - Human
@@ -67,6 +67,7 @@ Author: Jordan
 
 # Relationships
 
-| Name     | Relationship |
-| -------- | ------------ |
-| [[Loeb]] | Boss         |
+| Name                | Relationship  |
+| ------------------- | ------------- |
+| [[Loeb]]            | Boss          |
+| [[Sleeto Van Coof]] | Father Figure |

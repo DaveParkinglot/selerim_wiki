@@ -7,14 +7,9 @@ description: |-
   —Arctur Execlostrabaum
   Foremost Loremaster of Selerim, Headmaster of White Grove Academy
 created: 2026-04-21T13:58:34.000Z
-modified: 2026-12-19T15:57:19.316Z
-published: 2026-12-19T15:57:19.316Z
+modified: 2026-12-21T13:17:43.998Z
+published: 2026-12-21T13:17:43.998Z
 socialImage: z_assets/summer_lands.webp
-socialDescription: |-
-  “The world of Selerim is ever-changing, inconsistent, and seemingly always unfinished.
-  Its histories are neither a science, nor are they exact.”
-  —Arctur Execlostrabaum
-  Foremost Loremaster of Selerim, Headmaster of White Grove Academy
 Author: Jordan
 image: summer_lands.webp
 ---

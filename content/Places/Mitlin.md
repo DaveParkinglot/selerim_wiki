@@ -2,8 +2,8 @@
 publish: true
 title: Mitlin, Treetop Town
 created: 2025-09-24T12:16:34.000Z
-modified: 2026-12-07T14:11:56.584Z
-published: 2026-12-07T14:11:56.584Z
+modified: 2026-12-21T13:28:36.113Z
+published: 2026-12-21T13:28:36.113Z
 tags:
   - Tanglewood-Peninsula
   - Settlement
@@ -65,8 +65,9 @@ The [[Dragon Faithful]] is the largest religious sect in Mitlin, though many elv
 	- Mitlin's rangers fiercely defend its borders from external threats
 - **Points of Interest**: 
 	- [[Kindlethicket]], a fey crossing, is less than a day's journey from Mitlin
-	- The edge of The Forsaken Expanse is a few hours' journey northeast
+	- The edge of [[The Forsaken Expanse]] is a few hours' journey northeast
 	- Jack of Owl Trades, [[Bwanson Wagwan]]'s magic shop
 	- Silver Oak Market (MitMart) boasts many market vendors with various items for sale
 	- Fadeleaf Dispensary, run by Arabelle and Aranthor Fadeleaf
 	- Longwood Tavern, owned for generations by the Phlegathon family and new entrant / angel investor [[Detzin Stringwisp]]
+	- The Honey Bear, mead shop with a secret gambling den in the basement
