@@ -1,12 +1,12 @@
 ---
 publish: true
 created: 2025-08-21T15:41:30.000Z
-modified: 2026-12-12T15:17:10.589Z
-published: 2026-12-12T15:17:10.589Z
+modified: 2026-12-27T21:21:21.311Z
+published: 2026-12-27T21:21:21.311Z
 Author: Jordan
 ---
 
-List of deities relevant to the world of Selerim that have come up so far (not an exhaustive list).
+List of deities relevant to the [[Summer Lands]] of Selerim that have come up so far (not an exhaustive list).
 
 For a more exhaustive list of potential deities, visit [https://5e.tools/deities.html](https://5e.tools/deities.html).
 
@@ -34,3 +34,18 @@ For a more exhaustive list of potential deities, visit [https://5e.tools/deitie
 | Yondalla        | Chaotic Good   | Halflings             | Life, Twilight             | Cornucopia                                         | [Yondalla](https://5e.tools/deities.html#yondalla_halfling_mtf)                         |
 | Dendar          | Neutral Evil   | Yuan-ti               | Fear, Dreams               | Blue-black scales                                  | [Dendar](https://forgottenrealms.fandom.com/wiki/Dendar)                                |
 | Azuth           | Lawful Neutral | Prime Deities         | Arcana, Knowledge, Balance | A streak of blue flame                             | [Azuth](https://5e.tools/deities.html#azuth_faer%c3%bbnian_scag)                        |
+
+# Deities of Dreth
+The frostbitten realm of [[Dreth]] has its own list of deities. Some are unique to Dreth, and some are not.
+
+| Name               | Alignment | Shadowdark Equivalent | Description                                                                                                                                                                                                                                         |
+| ------------------ | --------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Azuth              | Neutral   | Ord                   | Azuth the Wise, the First Magister, the Lord of Spellcraft. He is the god of magic, knowledge, secrets, and equilibrium.                                                                                                                            |
+| Bahamut            | Lawful    | Madeera               | Bahamut the Platinum Dragon is a pillar of justice and law. It is said that the very laws of reality are written into his platinum scales in precise, exacting symbols.                                                                             |
+| Dendar             | Chaotic   | n/a                   | The Night Serpent, Dream Eater, She Who Will Swallow Selerim. Dendar is a colossal, primordial serpent with blue-black scales. She is worshipped by her favored yuan-ti, who believe that she will soon return to devour the dreams of her enemies. |
+| Gruumsh            | Chaotic   | Ramlaat               | Gruumsh One-Eye is the Pillager, the Barbaric, the Horde. Many orcs worship him and live by the Blood Rite, a prophecy that says only the strongest will survive a coming doom.                                                                     |
+| Melora             | Neutral   | Gede                  | The god of nature, wilderness, and storms. Melora is usually peaceful, but primal storms rage when her anger rises. She is worshipped by elves, druids, and those who set out into the storm.                                                       |
+| Saint Mikael       | Lawful    | Saint Terragnis       | A legendary knight who is the patron of most lawful humans. She ascended to godhood long ago and is the embodiment of righteousness and justice.                                                                                                    |
+| Slurponwy the Vile | Chaotic   | Shune the Vile        | The Slime Witch whispers arcane secrets to sorcerers and witches who call to her in the dark hours. She schemes to displace Azuth so she can control the vast flow of magic herself.                                                                |
+| Tiamat             | Chaotic   | Memnon                | Tiamat is the ultimate manifestation of Chaos. She is depicted as Bahamut's twin, a red-scaled dragon whose ultimate ambition is to rend the laws of reality from her brother's platinum scales.                                                    |
+| The Lost           | Neutral   | The Lost              | Remaining gods are lost to the ages, their names expunged from history and memory. Yet their whispered legend lingers on in ancient, forbidden texts and secret, deep places...                                                                     |

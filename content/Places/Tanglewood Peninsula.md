@@ -4,8 +4,8 @@ aliases:
   - Tanglewood
 title: Tanglewood Peninsula
 created: 2025-11-02T15:13:27.000Z
-modified: 2026-07-27T20:20:46.089Z
-published: 2026-07-27T20:20:46.089Z
+modified: 2026-12-27T21:05:09.514Z
+published: 2026-12-27T21:05:09.514Z
 tags:
   - Tanglewood-Peninsula
   - Region
@@ -23,13 +23,13 @@ Appearances:
   - "[[The Marrowsucker Contract]]"
   - "[[The Crimsonclaw Bounty]]"
   - "[[Lighting the Lighthouse]]"
+Author: Jordan
 marker:
   - coordinates: 1060, 3150
     icon: game-icons:jungle
     colour: "#008000"
     minZoom: -4
     mapName: Summer_Lands_Map
-Author: Jordan
 ---
 
 > [!infobox|right]
